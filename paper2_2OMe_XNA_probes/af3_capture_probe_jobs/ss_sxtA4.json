@@ -1,0 +1,16 @@
+[
+  {
+    "name": "ss_sxtA4",
+    "modelSeeds": [],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "ACATCACCTACGTGTGCGACGGCGT",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]

@@ -1,0 +1,2 @@
+15.57 27.04
+ss_capture_on_c0 ss_capture_on_c1 ss_capture_on_c2 ss_capture_on_c3 ss_capture_mon_c0 ss_capture_mon_c1 ss_sxta4_c0

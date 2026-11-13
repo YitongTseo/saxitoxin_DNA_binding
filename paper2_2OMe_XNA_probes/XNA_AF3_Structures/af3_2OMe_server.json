@@ -1,0 +1,218 @@
+[
+  {
+    "name": "aptamer_2OMe_fully_modified",
+    "modelSeeds": [],
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GGCGGGUUUUGAGGGUCGCAUCCCGUGGAAACAGGUUCAUUGUUCCCGCC",
+          "count": 1,
+          "modifications": [
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 1
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 2
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 3
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 4
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 5
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 6
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 7
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 8
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 9
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 10
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 11
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 12
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 13
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 14
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 15
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 16
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 17
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 18
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 19
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 20
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 21
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 22
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 23
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 24
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 25
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 26
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 27
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 28
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 29
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 30
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 31
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 32
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 33
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 34
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 35
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 36
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 37
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 38
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 39
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 40
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 41
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 42
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 43
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 44
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 45
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 46
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 47
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 48
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 49
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 50
+            }
+          ]
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]

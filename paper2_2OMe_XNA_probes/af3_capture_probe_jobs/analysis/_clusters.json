@@ -1,0 +1,143 @@
+{
+ "ss_capture_on": [
+  {
+   "n": 7,
+   "medoid": "ss_capture_on_seed3_model1",
+   "db": "((...)).((.(((...).))..))",
+   "wc": 7,
+   "gu": 1,
+   "plddt": 45.32609272271588,
+   "members": [
+    "ss_capture_on_seed1_model0",
+    "ss_capture_on_seed1_model1",
+    "ss_capture_on_seed1_model2",
+    "ss_capture_on_seed1_model3",
+    "ss_capture_on_seed2_model0",
+    "ss_capture_on_seed3_model1",
+    "ss_capture_on_seed3_model2"
+   ]
+  },
+  {
+   "n": 3,
+   "medoid": "ss_capture_on_seed2_model3",
+   "db": "..((....))((((....))).)..",
+   "wc": 7,
+   "gu": 0,
+   "plddt": 43.727875593529276,
+   "members": [
+    "ss_capture_on_seed1_model4",
+    "ss_capture_on_seed2_model3",
+    "ss_capture_on_seed3_model3"
+   ]
+  },
+  {
+   "n": 2,
+   "medoid": "ss_capture_on_seed2_model2",
+   "db": "((([.(.[)[[[.)))...]]].]]",
+   "wc": 8,
+   "gu": 1,
+   "plddt": 47.417210056960585,
+   "members": [
+    "ss_capture_on_seed2_model2",
+    "ss_capture_on_seed3_model4"
+   ]
+  },
+  {
+   "n": 1,
+   "medoid": "ss_capture_on_seed2_model1",
+   "db": ".(......)(.(((...).))..).",
+   "wc": 6,
+   "gu": 0,
+   "plddt": 46.168354923672815,
+   "members": [
+    "ss_capture_on_seed2_model1"
+   ]
+  },
+  {
+   "n": 1,
+   "medoid": "ss_capture_on_seed3_model0",
+   "db": "..((....))((((....))))...",
+   "wc": 7,
+   "gu": 0,
+   "plddt": 52.69645209842789,
+   "members": [
+    "ss_capture_on_seed3_model0"
+   ]
+  },
+  {
+   "n": 1,
+   "medoid": "ss_capture_on_seed2_model4",
+   "db": "..(((..))[((((...)).)))].",
+   "wc": 7,
+   "gu": 2,
+   "plddt": 42.33787900660743,
+   "members": [
+    "ss_capture_on_seed2_model4"
+   ]
+  }
+ ],
+ "ss_capture_mon": [
+  {
+   "n": 14,
+   "medoid": "ss_capture_mon_seed1_model3",
+   "db": ".(((((.((....)).)))))....",
+   "wc": 5,
+   "gu": 1,
+   "plddt": 66.86791428571429,
+   "members": [
+    "ss_capture_mon_seed1_model0",
+    "ss_capture_mon_seed1_model1",
+    "ss_capture_mon_seed1_model2",
+    "ss_capture_mon_seed1_model3",
+    "ss_capture_mon_seed1_model4",
+    "ss_capture_mon_seed2_model0",
+    "ss_capture_mon_seed2_model1",
+    "ss_capture_mon_seed2_model2",
+    "ss_capture_mon_seed2_model3",
+    "ss_capture_mon_seed3_model0",
+    "ss_capture_mon_seed3_model1",
+    "ss_capture_mon_seed3_model2",
+    "ss_capture_mon_seed3_model3",
+    "ss_capture_mon_seed3_model4"
+   ]
+  },
+  {
+   "n": 1,
+   "medoid": "ss_capture_mon_seed2_model4",
+   "db": ".((((..((....))..))))....",
+   "wc": 5,
+   "gu": 1,
+   "plddt": 64.40714648033126,
+   "members": [
+    "ss_capture_mon_seed2_model4"
+   ]
+  }
+ ],
+ "ss_sxta4": [
+  {
+   "n": 15,
+   "medoid": "ss_sxta4_seed3_model2",
+   "db": "(((.[.[[[..[))).]]].]]...",
+   "wc": 9,
+   "gu": 1,
+   "plddt": 88.79264122123492,
+   "members": [
+    "ss_sxta4_seed1_model0",
+    "ss_sxta4_seed1_model1",
+    "ss_sxta4_seed1_model2",
+    "ss_sxta4_seed1_model3",
+    "ss_sxta4_seed1_model4",
+    "ss_sxta4_seed2_model0",
+    "ss_sxta4_seed2_model1",
+    "ss_sxta4_seed2_model2",
+    "ss_sxta4_seed2_model3",
+    "ss_sxta4_seed2_model4",
+    "ss_sxta4_seed3_model0",
+    "ss_sxta4_seed3_model1",
+    "ss_sxta4_seed3_model2",
+    "ss_sxta4_seed3_model3",
+    "ss_sxta4_seed3_model4"
+   ]
+  }
+ ]
+}

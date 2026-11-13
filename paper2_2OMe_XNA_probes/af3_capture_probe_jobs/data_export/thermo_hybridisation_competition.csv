@@ -1,0 +1,5 @@
+system,temperature_C,dG_duplex_kcal_per_mol,dG_fold_target_kcal_per_mol,dG_fold_probe_kcal_per_mol,dG_effective_kcal_per_mol,fold_penalty_kcal_per_mol
+Capture ON:sxtA4,25,-38.9765,-3.4504,-3.66183,-31.8643,7.11223
+Capture mON:sxtA4,25,-35.476,-3.4504,-7.26252,-24.7631,10.7129
+Capture ON:sxtA4,37,-32.3024,-1.99752,-2.16996,-28.1349,4.16748
+Capture mON:sxtA4,37,-27.7112,-1.99752,-5.43187,-20.2818,7.42939

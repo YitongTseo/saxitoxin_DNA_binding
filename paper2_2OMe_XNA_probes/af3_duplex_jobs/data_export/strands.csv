@@ -1,0 +1,5 @@
+strand,chemistry,sequence_5to3,length_nt,assay_5prime_modification,plot_colour_hex
+ON1,DNA,GTTTCCACGGGA,12,none,#184f9c
+ON2,DNA,TCCCGTGGAAAC,12,thiol-C6 (not modelled),#7db5ee
+mON1,2'-OMe RNA,GUUUCCACGGGA,12,none,#c9480f
+mON2,2'-OMe RNA,UCCCGUGGAAAC,12,thiol-C6 (not modelled),#f7a56e

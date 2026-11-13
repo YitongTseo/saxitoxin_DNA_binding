@@ -1,0 +1,16 @@
+[
+  {
+    "name": "ss_capture_ON",
+    "modelSeeds": [],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "ACGCCGTCGCACACGTAGGTGATGT",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]

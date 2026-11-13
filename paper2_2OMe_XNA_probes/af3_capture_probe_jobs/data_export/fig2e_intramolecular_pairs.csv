@@ -1,0 +1,76 @@
+system,position_i,position_j,base_i,base_j,pair_type,n_models_with_pair,fraction_of_models
+ss Capture ON,1,7,A,T,Watson-Crick,6,0.4
+ss Capture ON,1,8,A,C,non-canonical,2,0.133333
+ss Capture ON,1,16,A,T,Watson-Crick,1,0.0666667
+ss Capture ON,2,6,C,G,Watson-Crick,7,0.466667
+ss Capture ON,2,9,C,G,Watson-Crick,1,0.0666667
+ss Capture ON,2,15,C,G,Watson-Crick,2,0.133333
+ss Capture ON,2,23,C,T,non-canonical,1,0.0666667
+ss Capture ON,3,6,G,G,non-canonical,1,0.0666667
+ss Capture ON,3,9,G,G,non-canonical,2,0.133333
+ss Capture ON,3,10,G,C,Watson-Crick,4,0.266667
+ss Capture ON,3,14,G,C,Watson-Crick,2,0.133333
+ss Capture ON,3,19,G,G,non-canonical,1,0.0666667
+ss Capture ON,3,23,G,T,G-U/G-T wobble,1,0.0666667
+ss Capture ON,3,24,G,G,non-canonical,2,0.133333
+ss Capture ON,4,9,C,G,Watson-Crick,5,0.333333
+ss Capture ON,4,20,C,T,non-canonical,2,0.133333
+ss Capture ON,4,24,C,G,Watson-Crick,1,0.0666667
+ss Capture ON,5,8,C,C,non-canonical,1,0.0666667
+ss Capture ON,5,9,C,G,Watson-Crick,1,0.0666667
+ss Capture ON,5,21,C,G,Watson-Crick,1,0.0666667
+ss Capture ON,6,9,G,G,non-canonical,1,0.0666667
+ss Capture ON,6,10,G,C,Watson-Crick,2,0.133333
+ss Capture ON,6,11,G,A,non-canonical,1,0.0666667
+ss Capture ON,6,22,G,A,non-canonical,1,0.0666667
+ss Capture ON,7,22,T,A,Watson-Crick,1,0.0666667
+ss Capture ON,8,25,C,T,non-canonical,1,0.0666667
+ss Capture ON,9,24,G,G,non-canonical,7,0.466667
+ss Capture ON,9,25,G,T,G-U/G-T wobble,8,0.533333
+ss Capture ON,10,24,C,G,Watson-Crick,15,1
+ss Capture ON,11,22,A,A,non-canonical,10,0.666667
+ss Capture ON,11,23,A,T,Watson-Crick,6,0.4
+ss Capture ON,12,21,C,G,Watson-Crick,15,1
+ss Capture ON,13,19,A,G,non-canonical,2,0.133333
+ss Capture ON,13,20,A,T,Watson-Crick,15,1
+ss Capture ON,13,21,A,G,non-canonical,13,0.866667
+ss Capture ON,14,18,C,G,Watson-Crick,5,0.333333
+ss Capture ON,14,19,C,G,Watson-Crick,14,0.933333
+ss Capture ON,15,18,G,G,non-canonical,10,0.666667
+ss Capture mON,1,22,A,A,non-canonical,5,0.333333
+ss Capture mON,1,23,A,U,Watson-Crick,1,0.0666667
+ss Capture mON,2,21,C,G,Watson-Crick,15,1
+ss Capture mON,2,22,C,A,non-canonical,3,0.2
+ss Capture mON,3,20,G,U,G-U/G-T wobble,15,1
+ss Capture mON,4,19,C,G,Watson-Crick,15,1
+ss Capture mON,5,18,C,G,Watson-Crick,15,1
+ss Capture mON,6,17,G,A,non-canonical,11,0.733333
+ss Capture mON,6,18,G,G,non-canonical,14,0.933333
+ss Capture mON,7,17,U,A,Watson-Crick,1,0.0666667
+ss Capture mON,8,15,C,G,Watson-Crick,15,1
+ss Capture mON,9,14,G,C,Watson-Crick,15,1
+ss Capture mON,9,15,G,G,non-canonical,3,0.2
+ss Capture mON,10,13,C,A,non-canonical,3,0.2
+ss sxtA4,1,15,A,T,Watson-Crick,15,1
+ss sxtA4,2,14,C,G,Watson-Crick,15,1
+ss sxtA4,3,13,A,T,Watson-Crick,14,0.933333
+ss sxtA4,3,14,A,G,non-canonical,2,0.133333
+ss sxtA4,3,16,A,G,non-canonical,14,0.933333
+ss sxtA4,4,11,T,C,non-canonical,8,0.533333
+ss sxtA4,4,12,T,G,G-U/G-T wobble,7,0.466667
+ss sxtA4,4,17,T,C,non-canonical,3,0.2
+ss sxtA4,5,10,C,A,non-canonical,3,0.2
+ss sxtA4,5,11,C,C,non-canonical,3,0.2
+ss sxtA4,5,18,C,G,Watson-Crick,9,0.6
+ss sxtA4,5,19,C,A,non-canonical,5,0.333333
+ss sxtA4,6,19,A,A,non-canonical,3,0.2
+ss sxtA4,7,22,C,G,Watson-Crick,15,1
+ss sxtA4,8,21,C,G,Watson-Crick,15,1
+ss sxtA4,9,19,T,A,Watson-Crick,6,0.4
+ss sxtA4,9,20,T,C,non-canonical,2,0.133333
+ss sxtA4,10,18,A,G,non-canonical,1,0.0666667
+ss sxtA4,10,19,A,A,non-canonical,11,0.733333
+ss sxtA4,11,18,C,G,Watson-Crick,15,1
+ss sxtA4,12,17,G,C,Watson-Crick,15,1
+ss sxtA4,12,18,G,G,non-canonical,3,0.2
+ss sxtA4,13,16,T,G,G-U/G-T wobble,10,0.666667

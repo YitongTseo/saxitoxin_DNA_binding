@@ -1,0 +1,7 @@
+system,temperature_C,mfe_structure,mfe_kcal_per_mol,ensemble_dG_kcal_per_mol,centroid_structure,parameters
+ss Capture ON,25,.((((..((....))..))))....,-2.76,-3.66183,.........................,"ViennaRNA 2.7, DNA parameters"
+ss Capture ON,37,.((((..((....))..))))....,-1.02,-2.16996,.........................,"ViennaRNA 2.7, DNA parameters"
+ss Capture mON,25,....((((((........)))))).,-6.95,-7.26252,....((((((........)))))).,"ViennaRNA 2.7, RNA parameters (proxy for 2'-OMe)"
+ss Capture mON,37,....((((((........)))))).,-5.11,-5.43187,....((((((........)))))).,"ViennaRNA 2.7, RNA parameters (proxy for 2'-OMe)"
+ss sxtA4,25,....(((....)))(((....))).,-2.15,-3.4504,....(((....)))...........,"ViennaRNA 2.7, DNA parameters"
+ss sxtA4,37,..........(((.....)))....,-0.77,-1.99752,.........................,"ViennaRNA 2.7, DNA parameters"

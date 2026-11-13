@@ -1,0 +1,122 @@
+[
+  {
+    "name": "duplex_ON1_XNA_ON2_XNA",
+    "modelSeeds": [],
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GUUUCCACGGGA",
+          "count": 1,
+          "modifications": [
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 1
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 2
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 3
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 4
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 5
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 6
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 7
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 8
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 9
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 10
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 11
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 12
+            }
+          ]
+        }
+      },
+      {
+        "rnaSequence": {
+          "sequence": "UCCCGUGGAAAC",
+          "count": 1,
+          "modifications": [
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 1
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 2
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 3
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 4
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 5
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 6
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 7
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 8
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 9
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 10
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 11
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 12
+            }
+          ]
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]

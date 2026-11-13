@@ -1,0 +1,22 @@
+[
+  {
+    "name": "duplex_capture_ON_sxtA4",
+    "modelSeeds": [],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "ACGCCGTCGCACACGTAGGTGATGT",
+          "count": 1
+        }
+      },
+      {
+        "dnaSequence": {
+          "sequence": "ACATCACCTACGTGTGCGACGGCGT",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]

@@ -1,0 +1,176 @@
+system,backbone,strand,strand_chemistry,position_5to3,base,pLDDT_mean,pLDDT_sd,n_models
+ss Capture ON,DNA,Capture ON,DNA,1,A,40.109,2.74987,15
+ss Capture ON,DNA,Capture ON,DNA,2,C,41.8008,3.56155,15
+ss Capture ON,DNA,Capture ON,DNA,3,G,39.634,3.96912,15
+ss Capture ON,DNA,Capture ON,DNA,4,C,39.9797,3.64026,15
+ss Capture ON,DNA,Capture ON,DNA,5,C,41.15,3.40347,15
+ss Capture ON,DNA,Capture ON,DNA,6,G,41.4148,2.71596,15
+ss Capture ON,DNA,Capture ON,DNA,7,T,41.7874,2.32771,15
+ss Capture ON,DNA,Capture ON,DNA,8,C,41.8822,2.42838,15
+ss Capture ON,DNA,Capture ON,DNA,9,G,42.9427,2.44186,15
+ss Capture ON,DNA,Capture ON,DNA,10,C,45.7702,2.09428,15
+ss Capture ON,DNA,Capture ON,DNA,11,A,47.2746,2.31992,15
+ss Capture ON,DNA,Capture ON,DNA,12,C,48.9163,2.70159,15
+ss Capture ON,DNA,Capture ON,DNA,13,A,48.5679,2.65918,15
+ss Capture ON,DNA,Capture ON,DNA,14,C,48.4938,2.28442,15
+ss Capture ON,DNA,Capture ON,DNA,15,G,47.2132,2.2045,15
+ss Capture ON,DNA,Capture ON,DNA,16,T,47.3416,2.34251,15
+ss Capture ON,DNA,Capture ON,DNA,17,A,47.899,2.31746,15
+ss Capture ON,DNA,Capture ON,DNA,18,G,46.0638,2.20854,15
+ss Capture ON,DNA,Capture ON,DNA,19,G,47.738,2.51235,15
+ss Capture ON,DNA,Capture ON,DNA,20,T,48.2822,2.71107,15
+ss Capture ON,DNA,Capture ON,DNA,21,G,48.7435,2.91608,15
+ss Capture ON,DNA,Capture ON,DNA,22,A,46.2778,3.11664,15
+ss Capture ON,DNA,Capture ON,DNA,23,T,46.7166,2.93217,15
+ss Capture ON,DNA,Capture ON,DNA,24,G,47.4825,3.07431,15
+ss Capture ON,DNA,Capture ON,DNA,25,T,43.8796,2.90118,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,1,A,59.0201,1.63132,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,2,C,66.1486,1.86221,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,3,G,70.2431,1.88756,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,4,C,72.7461,1.85973,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,5,C,73.2726,1.70447,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,6,G,66.0407,1.74741,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,7,U,65.3397,1.99407,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,8,C,70.3387,2.04328,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,9,G,67.6376,2.371,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,10,C,60.461,1.67815,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,11,A,53.8746,2.061,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,12,C,60.5279,2.64591,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,13,A,61.8595,2.77603,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,14,C,66.6025,2.39316,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,15,G,67.9422,2.22898,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,16,U,68.2927,2.22141,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,17,A,70.0358,1.88331,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,18,G,75.2523,1.53607,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,19,G,76.5566,1.53187,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,20,U,74.5562,1.54985,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,21,G,70.251,1.34393,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,22,A,60.0819,1.12389,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,23,U,59.0405,1.52082,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,24,G,54.7669,2.19907,15
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,25,U,49.9833,1.76253,15
+ss sxtA4,DNA,sxtA4,DNA,1,A,86.6248,1.13294,15
+ss sxtA4,DNA,sxtA4,DNA,2,C,88.4388,1.6374,15
+ss sxtA4,DNA,sxtA4,DNA,3,A,89.1833,1.58274,15
+ss sxtA4,DNA,sxtA4,DNA,4,T,87.7688,1.33475,15
+ss sxtA4,DNA,sxtA4,DNA,5,C,88.3847,1.20526,15
+ss sxtA4,DNA,sxtA4,DNA,6,A,81.2692,3.70509,15
+ss sxtA4,DNA,sxtA4,DNA,7,C,86.4433,1.652,15
+ss sxtA4,DNA,sxtA4,DNA,8,C,87.1087,1.59515,15
+ss sxtA4,DNA,sxtA4,DNA,9,T,87.4335,1.18117,15
+ss sxtA4,DNA,sxtA4,DNA,10,A,89.7075,0.969765,15
+ss sxtA4,DNA,sxtA4,DNA,11,C,90.6891,0.919266,15
+ss sxtA4,DNA,sxtA4,DNA,12,G,91.6942,0.846772,15
+ss sxtA4,DNA,sxtA4,DNA,13,T,90.7723,0.885242,15
+ss sxtA4,DNA,sxtA4,DNA,14,G,91.8641,0.688601,15
+ss sxtA4,DNA,sxtA4,DNA,15,T,90.6913,0.976637,15
+ss sxtA4,DNA,sxtA4,DNA,16,G,90.6009,1.04644,15
+ss sxtA4,DNA,sxtA4,DNA,17,C,90.6915,0.920503,15
+ss sxtA4,DNA,sxtA4,DNA,18,G,91.0225,0.899476,15
+ss sxtA4,DNA,sxtA4,DNA,19,A,89.618,1.15112,15
+ss sxtA4,DNA,sxtA4,DNA,20,C,89.0465,1.21568,15
+ss sxtA4,DNA,sxtA4,DNA,21,G,89.7126,1.12406,15
+ss sxtA4,DNA,sxtA4,DNA,22,G,89.0273,1.23972,15
+ss sxtA4,DNA,sxtA4,DNA,23,C,85.5617,1.45792,15
+ss sxtA4,DNA,sxtA4,DNA,24,G,83.89,1.44993,15
+ss sxtA4,DNA,sxtA4,DNA,25,T,80.6025,1.56403,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,1,A,83.0028,1.30598,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,2,C,86.3521,1.42058,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,3,G,86.4243,1.57901,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,4,C,87.0593,1.34701,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,5,C,87.4972,1.22566,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,6,G,88.2057,1.27484,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,7,T,87.9715,1.16623,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,8,C,88.4198,1.2666,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,9,G,88.7807,1.20115,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,10,C,88.2387,1.23084,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,11,A,88.0088,1.38181,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,12,C,87.5122,1.09336,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,13,A,87.8833,1.18064,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,14,C,87.3907,1.19976,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,15,G,87.502,1.38463,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,16,T,87.7869,1.40434,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,17,A,87.6225,1.48903,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,18,G,87.7233,1.60689,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,19,G,87.1708,1.55089,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,20,T,87.5874,1.48523,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,21,G,86.7726,1.47447,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,22,A,85.3443,1.60959,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,23,T,86.8358,1.42197,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,24,G,86.3262,1.59761,15
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,25,T,85.9592,1.39693,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,1,A,81.5095,1.38329,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,2,C,86.5626,1.38562,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,3,A,86.8262,1.47001,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,4,T,86.9307,1.48345,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,5,C,86.902,1.38065,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,6,A,87.1509,1.46676,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,7,C,85.8594,1.44458,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,8,C,85.582,1.50478,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,9,T,86.4296,1.52914,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,10,A,85.7717,1.40953,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,11,C,86.1262,1.16571,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,12,G,87.4667,1.23711,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,13,T,88.4673,1.15815,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,14,G,88.8597,1.24466,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,15,T,88.7703,1.28484,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,16,G,88.4551,1.28027,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,17,C,88.1903,1.32288,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,18,G,89.762,1.47938,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,19,A,88.5886,1.46112,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,20,C,88.5638,1.32526,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,21,G,88.8232,1.45857,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,22,G,87.4475,1.55884,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,23,C,88.2277,1.34321,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,24,G,86.9756,1.60075,15
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,25,T,86.2121,1.23721,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,1,A,92.8384,0.602225,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,2,C,95.3308,0.646493,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,3,G,95.7361,0.530415,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,4,C,95.2424,0.360458,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,5,C,95.0538,0.34807,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,6,G,95.3879,0.32383,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,7,U,95.6365,0.326569,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,8,C,95.1853,0.438254,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,9,G,95.4338,0.522126,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,10,C,95.0948,0.574559,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,11,A,94.8045,0.563039,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,12,C,94.3998,0.545635,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,13,A,94.0385,0.458988,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,14,C,93.7897,0.43047,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,15,G,93.3614,0.600637,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,16,U,93.8669,0.584003,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,17,A,94.8073,0.461642,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,18,G,96.0253,0.390363,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,19,G,96.8593,0.34462,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,20,U,97.1641,0.332469,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,21,G,97.2282,0.333183,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,22,A,96.8518,0.307182,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,23,U,96.7921,0.246776,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,24,G,96.2526,0.200429,15
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,25,U,95.7573,0.195842,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,1,A,90.3317,0.477356,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,2,C,95.0041,0.292098,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,3,A,95.2504,0.284181,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,4,T,95.5877,0.406605,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,5,C,96.6945,0.367395,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,6,A,96.9754,0.602156,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,7,C,96.7386,0.515793,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,8,C,96.5619,0.479701,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,9,T,95.8372,0.469544,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,10,A,94.8106,0.565872,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,11,C,94.6406,0.485551,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,12,G,94.4251,0.451176,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,13,T,93.7359,0.465839,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,14,G,94.0323,0.417824,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,15,T,93.5029,0.49249,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,16,G,93.6635,0.762876,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,17,C,94.6416,0.786956,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,18,G,96.6662,0.538308,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,19,A,97.3105,0.364943,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,20,C,97.7786,0.207709,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,21,G,97.9638,0.158104,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,22,G,98.0886,0.120101,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,23,C,98.168,0.129854,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,24,G,98.1646,0.136658,15
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,25,T,97.1956,0.215669,15

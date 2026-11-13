@@ -1,0 +1,3 @@
+system,dH_kcal_per_mol,dS_cal_per_mol_K,Tm_C,dG25_kcal_per_mol,dG37_kcal_per_mol,parameter_source
+Capture ON:sxtA4,-204.8,-556.175,76.1092,-38.9765,-32.3024,SantaLucia 1998 unified NN + Owczarzy 2004 salt correction (trusted)
+Capture mON:sxtA4,-228.4,-647.07,64.0816,-35.476,-27.7112,Sugimoto 1995 RNA:DNA hybrid NN + 2'-OMe / T->U increments (estimate)

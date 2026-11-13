@@ -1,0 +1,737 @@
+# By using this file you agree to the legally binding terms of use found at alphafoldserver.com/output-terms
+data_4beaaa9a75be74dd
+#
+_entry.id 4beaaa9a75be74dd
+#
+loop_
+_atom_type.symbol
+C 
+N 
+O 
+P 
+#
+loop_
+_audit_author.name
+_audit_author.pdbx_ordinal
+"Google DeepMind" 1 
+"Isomorphic Labs" 2 
+#
+_audit_conform.dict_location https://raw.githubusercontent.com/ihmwg/ModelCIF/master/dist/mmcif_ma.dic
+_audit_conform.dict_name     mmcif_ma.dic
+_audit_conform.dict_version  1.4.9
+#
+loop_
+_chem_comp.formula
+_chem_comp.formula_weight
+_chem_comp.id
+_chem_comp.mon_nstd_flag
+_chem_comp.name
+_chem_comp.pdbx_smiles
+_chem_comp.pdbx_synonyms
+_chem_comp.type
+"C10 H14 N5 O6 P" 331.222 DA y "2'-DEOXYADENOSINE-5'-MONOPHOSPHATE" c1nc(c2c(n1)n(cn2)[C@H]3C[C@@H]([C@H](O3)COP(=O)(O)O)O)N  ? "DNA LINKING" 
+"C9 H14 N3 O7 P"  307.197 DC y "2'-DEOXYCYTIDINE-5'-MONOPHOSPHATE"  C1[C@@H]([C@H](O[C@H]1N2C=CC(=NC2=O)N)COP(=O)(O)O)O       ? "DNA LINKING" 
+"C10 H14 N5 O7 P" 347.221 DG y "2'-DEOXYGUANOSINE-5'-MONOPHOSPHATE" c1nc2c(n1[C@H]3C[C@@H]([C@H](O3)COP(=O)(O)O)O)N=C(NC2=O)N ? "DNA LINKING" 
+"C10 H15 N2 O8 P" 322.208 DT y "THYMIDINE-5'-MONOPHOSPHATE"         CC1=CN(C(=O)NC1=O)[C@H]2C[C@@H]([C@H](O2)COP(=O)(O)O)O    ? "DNA LINKING" 
+#
+_citation.book_publisher          ?
+_citation.country                 UK
+_citation.id                      primary
+_citation.journal_full            Nature
+_citation.journal_id_ASTM         NATUAS
+_citation.journal_id_CSD          0006
+_citation.journal_id_ISSN         0028-0836
+_citation.journal_volume          630
+_citation.page_first              493
+_citation.page_last               500
+_citation.pdbx_database_id_DOI    10.1038/s41586-024-07487-w
+_citation.pdbx_database_id_PubMed 38718835
+_citation.title                   "Accurate structure prediction of biomolecular interactions with AlphaFold 3"
+_citation.year                    2024
+#
+loop_
+_citation_author.citation_id
+_citation_author.name
+_citation_author.ordinal
+primary "Google DeepMind" 1 
+primary "Isomorphic Labs" 2 
+#
+loop_
+_entity.id
+_entity.pdbx_description
+_entity.type
+1 . polymer 
+2 . polymer 
+#
+loop_
+_entity_poly.entity_id
+_entity_poly.pdbx_strand_id
+_entity_poly.type
+1 A polydeoxyribonucleotide 
+2 B polydeoxyribonucleotide 
+#
+loop_
+_entity_poly_seq.entity_id
+_entity_poly_seq.hetero
+_entity_poly_seq.mon_id
+_entity_poly_seq.num
+1 n DG 1  
+1 n DT 2  
+1 n DT 3  
+1 n DT 4  
+1 n DC 5  
+1 n DC 6  
+1 n DA 7  
+1 n DC 8  
+1 n DG 9  
+1 n DG 10 
+1 n DG 11 
+1 n DA 12 
+2 n DT 1  
+2 n DC 2  
+2 n DC 3  
+2 n DC 4  
+2 n DG 5  
+2 n DT 6  
+2 n DG 7  
+2 n DG 8  
+2 n DA 9  
+2 n DA 10 
+2 n DA 11 
+2 n DC 12 
+#
+_ma_data.content_type "model coordinates"
+_ma_data.id           1
+_ma_data.name         Model
+#
+_ma_model_list.data_id          1
+_ma_model_list.model_group_id   1
+_ma_model_list.model_group_name "AlphaFold-beta-20231127 (baa66c34-2f7c-455c-9d77-f686cf8a9237 @ 2026-08-23 19:45:04)"
+_ma_model_list.model_id         1
+_ma_model_list.model_name       "Top ranked model"
+_ma_model_list.model_type       "Ab initio model"
+_ma_model_list.ordinal_id       1
+#
+loop_
+_ma_protocol_step.method_type
+_ma_protocol_step.ordinal_id
+_ma_protocol_step.protocol_id
+_ma_protocol_step.step_id
+"coevolution MSA" 1 1 1 
+"template search" 2 1 2 
+modeling          3 1 3 
+#
+loop_
+_ma_qa_metric.id
+_ma_qa_metric.mode
+_ma_qa_metric.name
+_ma_qa_metric.software_group_id
+_ma_qa_metric.type
+1 global pLDDT 1 pLDDT 
+2 local  pLDDT 1 pLDDT 
+#
+_ma_qa_metric_global.metric_id    1
+_ma_qa_metric_global.metric_value 82.09
+_ma_qa_metric_global.model_id     1
+_ma_qa_metric_global.ordinal_id   1
+#
+_ma_software_group.group_id    1
+_ma_software_group.ordinal_id  1
+_ma_software_group.software_id 1
+#
+loop_
+_ma_target_entity.data_id
+_ma_target_entity.entity_id
+_ma_target_entity.origin
+1 1 . 
+1 2 . 
+#
+loop_
+_ma_target_entity_instance.asym_id
+_ma_target_entity_instance.details
+_ma_target_entity_instance.entity_id
+A . 1 
+B . 2 
+#
+loop_
+_pdbx_data_usage.details
+_pdbx_data_usage.id
+_pdbx_data_usage.type
+_pdbx_data_usage.url
+;NON-COMMERCIAL USE ONLY, BY USING THIS FILE YOU AGREE TO THE TERMS OF USE FOUND
+AT alphafoldserver.com/output-terms.
+;
+1 license    ? 
+;THE INFORMATION IS NOT INTENDED FOR, HAS NOT BEEN VALIDATED FOR, AND IS NOT
+APPROVED FOR CLINICAL USE. IT SHOULD NOT BE USED FOR CLINICAL PURPOSE OR RELIED
+ON FOR MEDICAL OR OTHER PROFESSIONAL ADVICE. IT IS THEORETICAL MODELLING ONLY
+AND CAUTION SHOULD BE EXERCISED IN ITS USE. IT IS PROVIDED "AS-IS" WITHOUT ANY
+WARRANTY OF ANY KIND, WHETHER EXPRESSED OR IMPLIED. NO WARRANTY IS GIVEN THAT
+USE OF THE INFORMATION SHALL NOT INFRINGE THE RIGHTS OF ANY THIRD PARTY.
+;
+2 disclaimer ? 
+#
+loop_
+_pdbx_poly_seq_scheme.asym_id
+_pdbx_poly_seq_scheme.auth_seq_num
+_pdbx_poly_seq_scheme.entity_id
+_pdbx_poly_seq_scheme.hetero
+_pdbx_poly_seq_scheme.mon_id
+_pdbx_poly_seq_scheme.ndb_seq_num
+_pdbx_poly_seq_scheme.pdb_ins_code
+_pdbx_poly_seq_scheme.pdb_seq_num
+_pdbx_poly_seq_scheme.pdb_strand_id
+_pdbx_poly_seq_scheme.seq_id
+A 1  1 n DG 1  . 1  A 1  
+A 2  1 n DT 2  . 2  A 2  
+A 3  1 n DT 3  . 3  A 3  
+A 4  1 n DT 4  . 4  A 4  
+A 5  1 n DC 5  . 5  A 5  
+A 6  1 n DC 6  . 6  A 6  
+A 7  1 n DA 7  . 7  A 7  
+A 8  1 n DC 8  . 8  A 8  
+A 9  1 n DG 9  . 9  A 9  
+A 10 1 n DG 10 . 10 A 10 
+A 11 1 n DG 11 . 11 A 11 
+A 12 1 n DA 12 . 12 A 12 
+B 1  2 n DT 1  . 1  B 1  
+B 2  2 n DC 2  . 2  B 2  
+B 3  2 n DC 3  . 3  B 3  
+B 4  2 n DC 4  . 4  B 4  
+B 5  2 n DG 5  . 5  B 5  
+B 6  2 n DT 6  . 6  B 6  
+B 7  2 n DG 7  . 7  B 7  
+B 8  2 n DG 8  . 8  B 8  
+B 9  2 n DA 9  . 9  B 9  
+B 10 2 n DA 10 . 10 B 10 
+B 11 2 n DA 11 . 11 B 11 
+B 12 2 n DC 12 . 12 B 12 
+#
+_software.classification other
+_software.date           ?
+_software.description    "Structure prediction"
+_software.name           AlphaFold
+_software.pdbx_ordinal   1
+_software.type           package
+_software.version        "AlphaFold-beta-20231127 (baa66c34-2f7c-455c-9d77-f686cf8a9237 @ 2026-08-23 19:45:04)"
+#
+loop_
+_struct_asym.entity_id
+_struct_asym.id
+1 A 
+2 B 
+#
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_entity_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.B_iso_or_equiv
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+_atom_site.pdbx_PDB_model_num
+ATOM 1   O OP3   . DG A 1 1  ? 6.656   19.662  6.879   1.00 68.44 1  A 1 
+ATOM 2   P P     . DG A 1 1  ? 7.589   19.748  7.726   1.00 70.94 1  A 1 
+ATOM 3   O OP1   . DG A 1 1  ? 8.960   19.411  7.413   1.00 65.47 1  A 1 
+ATOM 4   O OP2   . DG A 1 1  ? 7.291   21.043  8.014   1.00 68.49 1  A 1 
+ATOM 5   O "O5'" . DG A 1 1  ? 7.238   18.815  8.983   1.00 70.20 1  A 1 
+ATOM 6   C "C5'" . DG A 1 1  ? 5.987   18.972  9.672   1.00 73.91 1  A 1 
+ATOM 7   C "C4'" . DG A 1 1  ? 5.723   17.795  10.576  1.00 77.94 1  A 1 
+ATOM 8   O "O4'" . DG A 1 1  ? 4.293   17.718  10.835  1.00 79.07 1  A 1 
+ATOM 9   C "C3'" . DG A 1 1  ? 6.111   16.438  9.992   1.00 79.75 1  A 1 
+ATOM 10  O "O3'" . DG A 1 1  ? 6.568   15.570  11.026  1.00 78.60 1  A 1 
+ATOM 11  C "C2'" . DG A 1 1  ? 4.819   15.957  9.359   1.00 80.42 1  A 1 
+ATOM 12  C "C1'" . DG A 1 1  ? 3.764   16.512  10.297  1.00 80.62 1  A 1 
+ATOM 13  N N9    . DG A 1 1  ? 2.499   16.826  9.637   1.00 80.88 1  A 1 
+ATOM 14  C C8    . DG A 1 1  ? 2.309   17.594  8.519   1.00 81.14 1  A 1 
+ATOM 15  N N7    . DG A 1 1  ? 1.058   17.687  8.165   1.00 81.64 1  A 1 
+ATOM 16  C C5    . DG A 1 1  ? 0.368   16.941  9.106   1.00 82.87 1  A 1 
+ATOM 17  C C6    . DG A 1 1  ? -1.014  16.659  9.252   1.00 82.80 1  A 1 
+ATOM 18  O O6    . DG A 1 1  ? -1.950  17.045  8.553   1.00 81.85 1  A 1 
+ATOM 19  N N1    . DG A 1 1  ? -1.272  15.841  10.349  1.00 82.21 1  A 1 
+ATOM 20  C C2    . DG A 1 1  ? -0.324  15.359  11.210  1.00 82.40 1  A 1 
+ATOM 21  N N2    . DG A 1 1  ? -0.743  14.576  12.211  1.00 82.08 1  A 1 
+ATOM 22  N N3    . DG A 1 1  ? 0.979   15.607  11.086  1.00 82.82 1  A 1 
+ATOM 23  C C4    . DG A 1 1  ? 1.250   16.399  10.019  1.00 83.01 1  A 1 
+ATOM 24  P P     . DT A 1 2  ? 7.096   14.118  10.691  1.00 76.60 2  A 1 
+ATOM 25  O OP1   . DT A 1 2  ? 8.239   13.792  11.582  1.00 72.42 2  A 1 
+ATOM 26  O OP2   . DT A 1 2  ? 7.274   14.006  9.227   1.00 73.23 2  A 1 
+ATOM 27  O "O5'" . DT A 1 2  ? 5.851   13.242  11.124  1.00 77.11 2  A 1 
+ATOM 28  C "C5'" . DT A 1 2  ? 5.335   13.347  12.449  1.00 76.26 2  A 1 
+ATOM 29  C "C4'" . DT A 1 2  ? 4.207   12.359  12.670  1.00 78.92 2  A 1 
+ATOM 30  O "O4'" . DT A 1 2  ? 3.016   12.809  11.988  1.00 80.08 2  A 1 
+ATOM 31  C "C3'" . DT A 1 2  ? 4.505   10.949  12.162  1.00 79.75 2  A 1 
+ATOM 32  O "O3'" . DT A 1 2  ? 4.168   9.991   13.175  1.00 78.77 2  A 1 
+ATOM 33  C "C2'" . DT A 1 2  ? 3.619   10.811  10.935  1.00 80.64 2  A 1 
+ATOM 34  C "C1'" . DT A 1 2  ? 2.457   11.734  11.248  1.00 80.81 2  A 1 
+ATOM 35  N N1    . DT A 1 2  ? 1.799   12.312  10.056  1.00 81.26 2  A 1 
+ATOM 36  C C2    . DT A 1 2  ? 0.420   12.217  9.954   1.00 81.81 2  A 1 
+ATOM 37  O O2    . DT A 1 2  ? -0.272  11.660  10.797  1.00 81.33 2  A 1 
+ATOM 38  N N3    . DT A 1 2  ? -0.118  12.792  8.837   1.00 81.72 2  A 1 
+ATOM 39  C C4    . DT A 1 2  ? 0.551   13.446  7.829   1.00 82.13 2  A 1 
+ATOM 40  O O4    . DT A 1 2  ? -0.060  13.931  6.877   1.00 81.34 2  A 1 
+ATOM 41  C C5    . DT A 1 2  ? 1.991   13.500  7.993   1.00 81.57 2  A 1 
+ATOM 42  C C7    . DT A 1 2  ? 2.822   14.187  6.954   1.00 80.80 2  A 1 
+ATOM 43  C C6    . DT A 1 2  ? 2.539   12.952  9.080   1.00 81.67 2  A 1 
+ATOM 44  P P     . DT A 1 3  ? 4.434   8.445   12.921  1.00 78.39 3  A 1 
+ATOM 45  O OP1   . DT A 1 3  ? 4.886   7.834   14.203  1.00 75.12 3  A 1 
+ATOM 46  O OP2   . DT A 1 3  ? 5.249   8.265   11.706  1.00 75.74 3  A 1 
+ATOM 47  O "O5'" . DT A 1 3  ? 2.955   7.938   12.618  1.00 78.32 3  A 1 
+ATOM 48  C "C5'" . DT A 1 3  ? 1.902   8.225   13.539  1.00 77.06 3  A 1 
+ATOM 49  C "C4'" . DT A 1 3  ? 0.580   7.675   13.043  1.00 79.26 3  A 1 
+ATOM 50  O "O4'" . DT A 1 3  ? 0.097   8.491   11.949  1.00 80.35 3  A 1 
+ATOM 51  C "C3'" . DT A 1 3  ? 0.650   6.237   12.523  1.00 79.74 3  A 1 
+ATOM 52  O "O3'" . DT A 1 3  ? -0.367  5.451   13.148  1.00 78.72 3  A 1 
+ATOM 53  C "C2'" . DT A 1 3  ? 0.452   6.370   11.027  1.00 80.38 3  A 1 
+ATOM 54  C "C1'" . DT A 1 3  ? -0.352  7.652   10.900  1.00 80.46 3  A 1 
+ATOM 55  N N1    . DT A 1 3  ? -0.151  8.385   9.625   1.00 81.20 3  A 1 
+ATOM 56  C C2    . DT A 1 3  ? -1.260  8.792   8.918   1.00 81.65 3  A 1 
+ATOM 57  O O2    . DT A 1 3  ? -2.411  8.566   9.276   1.00 81.45 3  A 1 
+ATOM 58  N N3    . DT A 1 3  ? -0.987  9.474   7.762   1.00 81.75 3  A 1 
+ATOM 59  C C4    . DT A 1 3  ? 0.254   9.791   7.250   1.00 82.10 3  A 1 
+ATOM 60  O O4    . DT A 1 3  ? 0.353   10.420  6.202   1.00 81.36 3  A 1 
+ATOM 61  C C5    . DT A 1 3  ? 1.376   9.332   8.036   1.00 81.72 3  A 1 
+ATOM 62  C C7    . DT A 1 3  ? 2.765   9.617   7.575   1.00 80.82 3  A 1 
+ATOM 63  C C6    . DT A 1 3  ? 1.123   8.663   9.175   1.00 81.52 3  A 1 
+ATOM 64  P P     . DT A 1 4  ? -0.453  3.890   12.865  1.00 79.77 4  A 1 
+ATOM 65  O OP1   . DT A 1 4  ? -0.897  3.222   14.107  1.00 76.55 4  A 1 
+ATOM 66  O OP2   . DT A 1 4  ? 0.781   3.447   12.185  1.00 77.33 4  A 1 
+ATOM 67  O "O5'" . DT A 1 4  ? -1.650  3.847   11.810  1.00 79.67 4  A 1 
+ATOM 68  C "C5'" . DT A 1 4  ? -2.892  4.463   12.130  1.00 78.54 4  A 1 
+ATOM 69  C "C4'" . DT A 1 4  ? -3.850  4.365   10.952  1.00 80.85 4  A 1 
+ATOM 70  O "O4'" . DT A 1 4  ? -3.453  5.295   9.920   1.00 81.69 4  A 1 
+ATOM 71  C "C3'" . DT A 1 4  ? -3.910  2.981   10.299  1.00 81.44 4  A 1 
+ATOM 72  O "O3'" . DT A 1 4  ? -5.260  2.532   10.245  1.00 80.27 4  A 1 
+ATOM 73  C "C2'" . DT A 1 4  ? -3.308  3.195   8.917   1.00 81.69 4  A 1 
+ATOM 74  C "C1'" . DT A 1 4  ? -3.559  4.667   8.658   1.00 81.99 4  A 1 
+ATOM 75  N N1    . DT A 1 4  ? -2.573  5.310   7.755   1.00 82.87 4  A 1 
+ATOM 76  C C2    . DT A 1 4  ? -3.046  6.067   6.697   1.00 83.29 4  A 1 
+ATOM 77  O O2    . DT A 1 4  ? -4.233  6.226   6.469   1.00 83.02 4  A 1 
+ATOM 78  N N3    . DT A 1 4  ? -2.073  6.635   5.913   1.00 83.46 4  A 1 
+ATOM 79  C C4    . DT A 1 4  ? -0.707  6.523   6.064   1.00 83.89 4  A 1 
+ATOM 80  O O4    . DT A 1 4  ? 0.063   7.089   5.289   1.00 83.20 4  A 1 
+ATOM 81  C C5    . DT A 1 4  ? -0.285  5.712   7.188   1.00 83.71 4  A 1 
+ATOM 82  C C7    . DT A 1 4  ? 1.175   5.525   7.447   1.00 82.54 4  A 1 
+ATOM 83  C C6    . DT A 1 4  ? -1.224  5.152   7.970   1.00 83.16 4  A 1 
+ATOM 84  P P     . DC A 1 5  ? -5.613  1.118   9.646   1.00 82.01 5  A 1 
+ATOM 85  O OP1   . DC A 1 5  ? -6.717  0.540   10.444  1.00 79.53 5  A 1 
+ATOM 86  O OP2   . DC A 1 5  ? -4.375  0.336   9.438   1.00 79.94 5  A 1 
+ATOM 87  O "O5'" . DC A 1 5  ? -6.183  1.536   8.217   1.00 82.19 5  A 1 
+ATOM 88  C "C5'" . DC A 1 5  ? -7.213  2.512   8.132   1.00 81.53 5  A 1 
+ATOM 89  C "C4'" . DC A 1 5  ? -7.540  2.827   6.680   1.00 83.63 5  A 1 
+ATOM 90  O "O4'" . DC A 1 5  ? -6.472  3.578   6.087   1.00 84.05 5  A 1 
+ATOM 91  C "C3'" . DC A 1 5  ? -7.749  1.589   5.812   1.00 83.95 5  A 1 
+ATOM 92  O "O3'" . DC A 1 5  ? -8.962  1.711   5.079   1.00 82.65 5  A 1 
+ATOM 93  C "C2'" . DC A 1 5  ? -6.531  1.566   4.901   1.00 83.49 5  A 1 
+ATOM 94  C "C1'" . DC A 1 5  ? -6.133  3.031   4.826   1.00 84.00 5  A 1 
+ATOM 95  N N1    . DC A 1 5  ? -4.691  3.256   4.600   1.00 85.18 5  A 1 
+ATOM 96  C C2    . DC A 1 5  ? -4.275  4.098   3.552   1.00 85.57 5  A 1 
+ATOM 97  O O2    . DC A 1 5  ? -5.126  4.629   2.831   1.00 85.03 5  A 1 
+ATOM 98  N N3    . DC A 1 5  ? -2.953  4.297   3.347   1.00 85.47 5  A 1 
+ATOM 99  C C4    . DC A 1 5  ? -2.055  3.704   4.143   1.00 85.79 5  A 1 
+ATOM 100 N N4    . DC A 1 5  ? -0.757  3.948   3.897   1.00 85.12 5  A 1 
+ATOM 101 C C5    . DC A 1 5  ? -2.450  2.849   5.215   1.00 85.39 5  A 1 
+ATOM 102 C C6    . DC A 1 5  ? -3.756  2.656   5.404   1.00 85.26 5  A 1 
+ATOM 103 P P     . DC A 1 6  ? -9.448  0.573   4.104   1.00 81.05 6  A 1 
+ATOM 104 O OP1   . DC A 1 6  ? -10.917 0.466   4.198   1.00 77.87 6  A 1 
+ATOM 105 O OP2   . DC A 1 6  ? -8.609  -0.630  4.293   1.00 78.38 6  A 1 
+ATOM 106 O "O5'" . DC A 1 6  ? -9.070  1.230   2.690   1.00 81.51 6  A 1 
+ATOM 107 C "C5'" . DC A 1 6  ? -9.526  2.536   2.382   1.00 80.55 6  A 1 
+ATOM 108 C "C4'" . DC A 1 6  ? -9.116  2.940   0.978   1.00 82.96 6  A 1 
+ATOM 109 O "O4'" . DC A 1 6  ? -7.709  3.254   0.951   1.00 83.57 6  A 1 
+ATOM 110 C "C3'" . DC A 1 6  ? -9.342  1.851   -0.069  1.00 83.55 6  A 1 
+ATOM 111 O "O3'" . DC A 1 6  ? -10.010 2.397   -1.195  1.00 82.27 6  A 1 
+ATOM 112 C "C2'" . DC A 1 6  ? -7.942  1.369   -0.417  1.00 83.26 6  A 1 
+ATOM 113 C "C1'" . DC A 1 6  ? -7.074  2.580   -0.115  1.00 83.74 6  A 1 
+ATOM 114 N N1    . DC A 1 6  ? -5.699  2.258   0.297   1.00 84.89 6  A 1 
+ATOM 115 C C2    . DC A 1 6  ? -4.611  2.829   -0.393  1.00 85.36 6  A 1 
+ATOM 116 O O2    . DC A 1 6  ? -4.834  3.580   -1.348  1.00 84.98 6  A 1 
+ATOM 117 N N3    . DC A 1 6  ? -3.352  2.545   -0.001  1.00 85.54 6  A 1 
+ATOM 118 C C4    . DC A 1 6  ? -3.137  1.728   1.038   1.00 85.90 6  A 1 
+ATOM 119 N N4    . DC A 1 6  ? -1.882  1.486   1.390   1.00 85.16 6  A 1 
+ATOM 120 C C5    . DC A 1 6  ? -4.226  1.130   1.752   1.00 85.45 6  A 1 
+ATOM 121 C C6    . DC A 1 6  ? -5.477  1.422   1.352   1.00 85.26 6  A 1 
+ATOM 122 P P     . DA A 1 7  ? -10.503 1.470   -2.372  1.00 81.45 7  A 1 
+ATOM 123 O OP1   . DA A 1 7  ? -11.837 1.928   -2.797  1.00 77.15 7  A 1 
+ATOM 124 O OP2   . DA A 1 7  ? -10.304 0.055   -1.986  1.00 78.11 7  A 1 
+ATOM 125 O "O5'" . DA A 1 7  ? -9.443  1.834   -3.509  1.00 81.66 7  A 1 
+ATOM 126 C "C5'" . DA A 1 7  ? -9.257  3.195   -3.891  1.00 81.46 7  A 1 
+ATOM 127 C "C4'" . DA A 1 7  ? -8.310  3.292   -5.070  1.00 83.56 7  A 1 
+ATOM 128 O "O4'" . DA A 1 7  ? -6.946  3.130   -4.609  1.00 84.04 7  A 1 
+ATOM 129 C "C3'" . DA A 1 7  ? -8.540  2.232   -6.142  1.00 84.40 7  A 1 
+ATOM 130 O "O3'" . DA A 1 7  ? -8.458  2.817   -7.424  1.00 83.19 7  A 1 
+ATOM 131 C "C2'" . DA A 1 7  ? -7.435  1.220   -5.882  1.00 84.42 7  A 1 
+ATOM 132 C "C1'" . DA A 1 7  ? -6.317  2.059   -5.283  1.00 84.52 7  A 1 
+ATOM 133 N N9    . DA A 1 7  ? -5.477  1.352   -4.316  1.00 85.33 7  A 1 
+ATOM 134 C C8    . DA A 1 7  ? -5.897  0.545   -3.293  1.00 85.48 7  A 1 
+ATOM 135 N N7    . DA A 1 7  ? -4.912  0.066   -2.570  1.00 85.05 7  A 1 
+ATOM 136 C C5    . DA A 1 7  ? -3.779  0.601   -3.156  1.00 85.83 7  A 1 
+ATOM 137 C C6    . DA A 1 7  ? -2.408  0.485   -2.858  1.00 86.12 7  A 1 
+ATOM 138 N N6    . DA A 1 7  ? -1.924  -0.239  -1.846  1.00 85.21 7  A 1 
+ATOM 139 N N1    . DA A 1 7  ? -1.529  1.141   -3.647  1.00 85.53 7  A 1 
+ATOM 140 C C2    . DA A 1 7  ? -2.003  1.865   -4.666  1.00 85.23 7  A 1 
+ATOM 141 N N3    . DA A 1 7  ? -3.269  2.056   -5.039  1.00 85.29 7  A 1 
+ATOM 142 C C4    . DA A 1 7  ? -4.116  1.393   -4.234  1.00 86.63 7  A 1 
+ATOM 143 P P     . DC A 1 8  ? -8.746  1.944   -8.708  1.00 81.33 8  A 1 
+ATOM 144 O OP1   . DC A 1 8  ? -9.376  2.814   -9.735  1.00 78.50 8  A 1 
+ATOM 145 O OP2   . DC A 1 8  ? -9.419  0.690   -8.304  1.00 79.25 8  A 1 
+ATOM 146 O "O5'" . DC A 1 8  ? -7.263  1.593   -9.188  1.00 81.95 8  A 1 
+ATOM 147 C "C5'" . DC A 1 8  ? -6.323  2.641   -9.390  1.00 81.07 8  A 1 
+ATOM 148 C "C4'" . DC A 1 8  ? -4.971  2.065   -9.790  1.00 83.34 8  A 1 
+ATOM 149 O "O4'" . DC A 1 8  ? -4.302  1.540   -8.634  1.00 84.08 8  A 1 
+ATOM 150 C "C3'" . DC A 1 8  ? -5.069  0.930   -10.807 1.00 83.88 8  A 1 
+ATOM 151 O "O3'" . DC A 1 8  ? -4.268  1.230   -11.942 1.00 82.81 8  A 1 
+ATOM 152 C "C2'" . DC A 1 8  ? -4.552  -0.293  -10.057 1.00 83.62 8  A 1 
+ATOM 153 C "C1'" . DC A 1 8  ? -3.696  0.309   -8.954  1.00 83.90 8  A 1 
+ATOM 154 N N1    . DC A 1 8  ? -3.635  -0.503  -7.709  1.00 85.03 8  A 1 
+ATOM 155 C C2    . DC A 1 8  ? -2.396  -0.805  -7.157  1.00 85.48 8  A 1 
+ATOM 156 O O2    . DC A 1 8  ? -1.363  -0.410  -7.710  1.00 84.91 8  A 1 
+ATOM 157 N N3    . DC A 1 8  ? -2.347  -1.533  -6.022  1.00 85.27 8  A 1 
+ATOM 158 C C4    . DC A 1 8  ? -3.471  -1.955  -5.437  1.00 85.55 8  A 1 
+ATOM 159 N N4    . DC A 1 8  ? -3.370  -2.656  -4.316  1.00 84.84 8  A 1 
+ATOM 160 C C5    . DC A 1 8  ? -4.754  -1.654  -5.994  1.00 85.00 8  A 1 
+ATOM 161 C C6    . DC A 1 8  ? -4.786  -0.931  -7.117  1.00 85.06 8  A 1 
+ATOM 162 P P     . DG A 1 9  ? -4.266  0.293   -13.202 1.00 82.32 9  A 1 
+ATOM 163 O OP1   . DG A 1 9  ? -4.245  1.143   -14.407 1.00 78.73 9  A 1 
+ATOM 164 O OP2   . DG A 1 9  ? -5.327  -0.738  -13.055 1.00 79.62 9  A 1 
+ATOM 165 O "O5'" . DG A 1 9  ? -2.849  -0.422  -13.058 1.00 82.14 9  A 1 
+ATOM 166 C "C5'" . DG A 1 9  ? -1.679  0.373   -12.888 1.00 81.80 9  A 1 
+ATOM 167 C "C4'" . DG A 1 9  ? -0.460  -0.512  -12.693 1.00 84.25 9  A 1 
+ATOM 168 O "O4'" . DG A 1 9  ? -0.478  -1.089  -11.374 1.00 84.66 9  A 1 
+ATOM 169 C "C3'" . DG A 1 9  ? -0.378  -1.670  -13.680 1.00 85.03 9  A 1 
+ATOM 170 O "O3'" . DG A 1 9  ? 0.946   -1.771  -14.189 1.00 83.81 9  A 1 
+ATOM 171 C "C2'" . DG A 1 9  ? -0.781  -2.876  -12.853 1.00 84.79 9  A 1 
+ATOM 172 C "C1'" . DG A 1 9  ? -0.350  -2.492  -11.444 1.00 84.68 9  A 1 
+ATOM 173 N N9    . DG A 1 9  ? -1.160  -3.086  -10.378 1.00 85.96 9  A 1 
+ATOM 174 C C8    . DG A 1 9  ? -2.530  -3.171  -10.329 1.00 86.14 9  A 1 
+ATOM 175 N N7    . DG A 1 9  ? -2.972  -3.744  -9.244  1.00 85.75 9  A 1 
+ATOM 176 C C5    . DG A 1 9  ? -1.825  -4.065  -8.532  1.00 86.45 9  A 1 
+ATOM 177 C C6    . DG A 1 9  ? -1.663  -4.698  -7.270  1.00 86.54 9  A 1 
+ATOM 178 O O6    . DG A 1 9  ? -2.535  -5.119  -6.508  1.00 85.53 9  A 1 
+ATOM 179 N N1    . DG A 1 9  ? -0.317  -4.821  -6.926  1.00 85.77 9  A 1 
+ATOM 180 C C2    . DG A 1 9  ? 0.737   -4.398  -7.680  1.00 86.01 9  A 1 
+ATOM 181 N N2    . DG A 1 9  ? 1.945   -4.610  -7.202  1.00 85.84 9  A 1 
+ATOM 182 N N3    . DG A 1 9  ? 0.601   -3.795  -8.870  1.00 86.29 9  A 1 
+ATOM 183 C C4    . DG A 1 9  ? -0.702  -3.660  -9.222  1.00 86.52 9  A 1 
+ATOM 184 P P     . DG A 1 10 ? 1.336   -2.867  -15.246 1.00 83.09 10 A 1 
+ATOM 185 O OP1   . DG A 1 10 ? 2.311   -2.283  -16.184 1.00 80.07 10 A 1 
+ATOM 186 O OP2   . DG A 1 10 ? 0.099   -3.502  -15.766 1.00 80.53 10 A 1 
+ATOM 187 O "O5'" . DG A 1 10 ? 2.092   -3.926  -14.316 1.00 82.67 10 A 1 
+ATOM 188 C "C5'" . DG A 1 10 ? 3.156   -3.482  -13.474 1.00 82.15 10 A 1 
+ATOM 189 C "C4'" . DG A 1 10 ? 3.746   -4.656  -12.702 1.00 84.34 10 A 1 
+ATOM 190 O "O4'" . DG A 1 10 ? 2.873   -5.024  -11.611 1.00 84.57 10 A 1 
+ATOM 191 C "C3'" . DG A 1 10 ? 3.946   -5.915  -13.538 1.00 84.79 10 A 1 
+ATOM 192 O "O3'" . DG A 1 10 ? 5.247   -6.439  -13.304 1.00 83.46 10 A 1 
+ATOM 193 C "C2'" . DG A 1 10 ? 2.848   -6.847  -13.065 1.00 84.52 10 A 1 
+ATOM 194 C "C1'" . DG A 1 10 ? 2.636   -6.419  -11.618 1.00 84.50 10 A 1 
+ATOM 195 N N9    . DG A 1 10 ? 1.284   -6.671  -11.098 1.00 85.79 10 A 1 
+ATOM 196 C C8    . DG A 1 10 ? 0.098   -6.365  -11.703 1.00 85.90 10 A 1 
+ATOM 197 N N7    . DG A 1 10 ? -0.942  -6.704  -10.983 1.00 85.53 10 A 1 
+ATOM 198 C C5    . DG A 1 10 ? -0.398  -7.258  -9.833  1.00 86.26 10 A 1 
+ATOM 199 C C6    . DG A 1 10 ? -1.029  -7.802  -8.675  1.00 86.22 10 A 1 
+ATOM 200 O O6    . DG A 1 10 ? -2.235  -7.900  -8.429  1.00 85.05 10 A 1 
+ATOM 201 N N1    . DG A 1 10 ? -0.098  -8.262  -7.747  1.00 85.28 10 A 1 
+ATOM 202 C C2    . DG A 1 10 ? 1.265   -8.203  -7.911  1.00 85.65 10 A 1 
+ATOM 203 N N2    . DG A 1 10 ? 2.004   -8.698  -6.922  1.00 85.52 10 A 1 
+ATOM 204 N N3    . DG A 1 10 ? 1.868   -7.692  -8.980  1.00 85.81 10 A 1 
+ATOM 205 C C4    . DG A 1 10 ? 0.979   -7.238  -9.894  1.00 86.15 10 A 1 
+ATOM 206 P P     . DG A 1 11 ? 5.800   -7.676  -14.104 1.00 82.63 11 A 1 
+ATOM 207 O OP1   . DG A 1 11 ? 7.161   -7.353  -14.569 1.00 80.82 11 A 1 
+ATOM 208 O OP2   . DG A 1 11 ? 4.770   -8.116  -15.074 1.00 80.92 11 A 1 
+ATOM 209 O "O5'" . DG A 1 11 ? 5.904   -8.769  -12.948 1.00 81.61 11 A 1 
+ATOM 210 C "C5'" . DG A 1 11 ? 6.626   -8.471  -11.752 1.00 80.66 11 A 1 
+ATOM 211 C "C4'" . DG A 1 11 ? 6.539   -9.629  -10.768 1.00 82.56 11 A 1 
+ATOM 212 O "O4'" . DG A 1 11 ? 5.204   -9.692  -10.208 1.00 82.76 11 A 1 
+ATOM 213 C "C3'" . DG A 1 11 ? 6.810   -10.994 -11.392 1.00 82.30 11 A 1 
+ATOM 214 O "O3'" . DG A 1 11 ? 7.624   -11.771 -10.510 1.00 80.89 11 A 1 
+ATOM 215 C "C2'" . DG A 1 11 ? 5.424   -11.589 -11.565 1.00 82.37 11 A 1 
+ATOM 216 C "C1'" . DG A 1 11 ? 4.639   -10.977 -10.412 1.00 82.33 11 A 1 
+ATOM 217 N N9    . DG A 1 11 ? 3.204   -10.820 -10.669 1.00 83.93 11 A 1 
+ATOM 218 C C8    . DG A 1 11 ? 2.606   -10.285 -11.781 1.00 84.00 11 A 1 
+ATOM 219 N N7    . DG A 1 11 ? 1.299   -10.272 -11.711 1.00 83.75 11 A 1 
+ATOM 220 C C5    . DG A 1 11 ? 1.020   -10.823 -10.470 1.00 84.57 11 A 1 
+ATOM 221 C C6    . DG A 1 11 ? -0.222  -11.071 -9.821  1.00 84.35 11 A 1 
+ATOM 222 O O6    . DG A 1 11 ? -1.363  -10.827 -10.236 1.00 83.01 11 A 1 
+ATOM 223 N N1    . DG A 1 11 ? -0.046  -11.657 -8.580  1.00 83.28 11 A 1 
+ATOM 224 C C2    . DG A 1 11 ? 1.162   -11.968 -8.014  1.00 83.67 11 A 1 
+ATOM 225 N N2    . DG A 1 11 ? 1.139   -12.531 -6.813  1.00 83.41 11 A 1 
+ATOM 226 N N3    . DG A 1 11 ? 2.334   -11.738 -8.603  1.00 83.53 11 A 1 
+ATOM 227 C C4    . DG A 1 11 ? 2.187   -11.168 -9.819  1.00 83.95 11 A 1 
+ATOM 228 P P     . DA A 1 12 ? 8.133   -13.187 -10.916 1.00 79.69 12 A 1 
+ATOM 229 O OP1   . DA A 1 12 ? 9.557   -13.288 -10.552 1.00 78.44 12 A 1 
+ATOM 230 O OP2   . DA A 1 12 ? 7.722   -13.466 -12.307 1.00 78.23 12 A 1 
+ATOM 231 O "O5'" . DA A 1 12 ? 7.281   -14.109 -9.942  1.00 78.01 12 A 1 
+ATOM 232 C "C5'" . DA A 1 12 ? 7.328   -13.897 -8.529  1.00 77.48 12 A 1 
+ATOM 233 C "C4'" . DA A 1 12 ? 6.491   -14.923 -7.794  1.00 78.03 12 A 1 
+ATOM 234 O "O4'" . DA A 1 12 ? 5.082   -14.636 -7.979  1.00 78.43 12 A 1 
+ATOM 235 C "C3'" . DA A 1 12 ? 6.700   -16.362 -8.274  1.00 78.12 12 A 1 
+ATOM 236 O "O3'" . DA A 1 12 ? 6.694   -17.261 -7.168  1.00 76.19 12 A 1 
+ATOM 237 C "C2'" . DA A 1 12 ? 5.507   -16.606 -9.189  1.00 77.74 12 A 1 
+ATOM 238 C "C1'" . DA A 1 12 ? 4.422   -15.736 -8.571  1.00 78.46 12 A 1 
+ATOM 239 N N9    . DA A 1 12 ? 3.448   -15.222 -9.541  1.00 79.19 12 A 1 
+ATOM 240 C C8    . DA A 1 12 ? 3.688   -14.668 -10.762 1.00 78.94 12 A 1 
+ATOM 241 N N7    . DA A 1 12 ? 2.618   -14.283 -11.393 1.00 79.00 12 A 1 
+ATOM 242 C C5    . DA A 1 12 ? 1.593   -14.604 -10.526 1.00 80.10 12 A 1 
+ATOM 243 C C6    . DA A 1 12 ? 0.192   -14.458 -10.597 1.00 79.83 12 A 1 
+ATOM 244 N N6    . DA A 1 12 ? -0.451  -13.906 -11.640 1.00 78.39 12 A 1 
+ATOM 245 N N1    . DA A 1 12 ? -0.552  -14.883 -9.563  1.00 78.85 12 A 1 
+ATOM 246 C C2    . DA A 1 12 ? 0.070   -15.432 -8.513  1.00 78.91 12 A 1 
+ATOM 247 N N3    . DA A 1 12 ? 1.375   -15.628 -8.327  1.00 78.90 12 A 1 
+ATOM 248 C C4    . DA A 1 12 ? 2.084   -15.184 -9.383  1.00 80.19 12 A 1 
+ATOM 249 O OP3   . DT B 2 1  ? -11.658 -16.842 -10.455 1.00 62.22 1  B 1 
+ATOM 250 P P     . DT B 2 1  ? -11.000 -15.969 -10.025 1.00 63.69 1  B 1 
+ATOM 251 O OP1   . DT B 2 1  ? -11.135 -16.475 -11.200 1.00 57.14 1  B 1 
+ATOM 252 O OP2   . DT B 2 1  ? -11.386 -14.714 -9.661  1.00 61.16 1  B 1 
+ATOM 253 O "O5'" . DT B 2 1  ? -9.593  -16.295 -9.253  1.00 64.74 1  B 1 
+ATOM 254 C "C5'" . DT B 2 1  ? -9.277  -17.595 -8.757  1.00 67.82 1  B 1 
+ATOM 255 C "C4'" . DT B 2 1  ? -8.136  -17.534 -7.745  1.00 71.68 1  B 1 
+ATOM 256 O "O4'" . DT B 2 1  ? -6.903  -17.246 -8.431  1.00 73.48 1  B 1 
+ATOM 257 C "C3'" . DT B 2 1  ? -8.300  -16.464 -6.670  1.00 74.65 1  B 1 
+ATOM 258 O "O3'" . DT B 2 1  ? -8.045  -17.032 -5.387  1.00 72.90 1  B 1 
+ATOM 259 C "C2'" . DT B 2 1  ? -7.287  -15.412 -7.044  1.00 73.57 1  B 1 
+ATOM 260 C "C1'" . DT B 2 1  ? -6.213  -16.199 -7.761  1.00 75.01 1  B 1 
+ATOM 261 N N1    . DT B 2 1  ? -5.436  -15.440 -8.766  1.00 76.10 1  B 1 
+ATOM 262 C C2    . DT B 2 1  ? -4.059  -15.476 -8.704  1.00 75.79 1  B 1 
+ATOM 263 O O2    . DT B 2 1  ? -3.438  -16.091 -7.839  1.00 75.25 1  B 1 
+ATOM 264 N N3    . DT B 2 1  ? -3.417  -14.752 -9.676  1.00 76.03 1  B 1 
+ATOM 265 C C4    . DT B 2 1  ? -4.004  -14.022 -10.694 1.00 75.70 1  B 1 
+ATOM 266 O O4    . DT B 2 1  ? -3.309  -13.426 -11.512 1.00 74.65 1  B 1 
+ATOM 267 C C5    . DT B 2 1  ? -5.454  -14.039 -10.694 1.00 74.39 1  B 1 
+ATOM 268 C C7    . DT B 2 1  ? -6.214  -13.289 -11.738 1.00 74.14 1  B 1 
+ATOM 269 C C6    . DT B 2 1  ? -6.090  -14.743 -9.742  1.00 75.93 1  B 1 
+ATOM 270 P P     . DC B 2 2  ? -8.200  -16.158 -4.060  1.00 73.06 2  B 1 
+ATOM 271 O OP1   . DC B 2 2  ? -8.699  -17.041 -2.982  1.00 68.76 2  B 1 
+ATOM 272 O OP2   . DC B 2 2  ? -8.913  -14.906 -4.365  1.00 69.25 2  B 1 
+ATOM 273 O "O5'" . DC B 2 2  ? -6.669  -15.814 -3.769  1.00 74.60 2  B 1 
+ATOM 274 C "C5'" . DC B 2 2  ? -5.714  -16.865 -3.637  1.00 74.35 2  B 1 
+ATOM 275 C "C4'" . DC B 2 2  ? -4.334  -16.307 -3.349  1.00 76.73 2  B 1 
+ATOM 276 O "O4'" . DC B 2 2  ? -3.797  -15.695 -4.542  1.00 78.38 2  B 1 
+ATOM 277 C "C3'" . DC B 2 2  ? -4.301  -15.248 -2.250  1.00 77.68 2  B 1 
+ATOM 278 O "O3'" . DC B 2 2  ? -3.260  -15.550 -1.323  1.00 76.79 2  B 1 
+ATOM 279 C "C2'" . DC B 2 2  ? -4.048  -13.956 -2.992  1.00 78.05 2  B 1 
+ATOM 280 C "C1'" . DC B 2 2  ? -3.287  -14.412 -4.223  1.00 79.24 2  B 1 
+ATOM 281 N N1    . DC B 2 2  ? -3.465  -13.542 -5.427  1.00 79.42 2  B 1 
+ATOM 282 C C2    . DC B 2 2  ? -2.331  -13.098 -6.127  1.00 79.91 2  B 1 
+ATOM 283 O O2    . DC B 2 2  ? -1.205  -13.419 -5.734  1.00 79.38 2  B 1 
+ATOM 284 N N3    . DC B 2 2  ? -2.501  -12.320 -7.220  1.00 79.98 2  B 1 
+ATOM 285 C C4    . DC B 2 2  ? -3.729  -11.986 -7.630  1.00 80.09 2  B 1 
+ATOM 286 N N4    . DC B 2 2  ? -3.841  -11.224 -8.718  1.00 79.15 2  B 1 
+ATOM 287 C C5    . DC B 2 2  ? -4.893  -12.427 -6.935  1.00 79.15 2  B 1 
+ATOM 288 C C6    . DC B 2 2  ? -4.715  -13.198 -5.848  1.00 79.27 2  B 1 
+ATOM 289 P P     . DC B 2 3  ? -3.038  -14.624 -0.024  1.00 76.07 3  B 1 
+ATOM 290 O OP1   . DC B 2 3  ? -2.627  -15.495 1.101   1.00 72.25 3  B 1 
+ATOM 291 O OP2   . DC B 2 3  ? -4.197  -13.719 0.131   1.00 73.63 3  B 1 
+ATOM 292 O "O5'" . DC B 2 3  ? -1.778  -13.753 -0.471  1.00 77.60 3  B 1 
+ATOM 293 C "C5'" . DC B 2 3  ? -0.587  -14.403 -0.904  1.00 77.06 3  B 1 
+ATOM 294 C "C4'" . DC B 2 3  ? 0.463   -13.377 -1.310  1.00 79.75 3  B 1 
+ATOM 295 O "O4'" . DC B 2 3  ? 0.094   -12.780 -2.569  1.00 80.92 3  B 1 
+ATOM 296 C "C3'" . DC B 2 3  ? 0.633   -12.239 -0.309  1.00 80.39 3  B 1 
+ATOM 297 O "O3'" . DC B 2 3  ? 2.018   -12.099 0.024   1.00 79.38 3  B 1 
+ATOM 298 C "C2'" . DC B 2 3  ? 0.087   -11.018 -1.039  1.00 80.45 3  B 1 
+ATOM 299 C "C1'" . DC B 2 3  ? 0.267   -11.376 -2.503  1.00 81.30 3  B 1 
+ATOM 300 N N1    . DC B 2 3  ? -0.727  -10.754 -3.412  1.00 81.94 3  B 1 
+ATOM 301 C C2    . DC B 2 3  ? -0.278  -10.049 -4.549  1.00 82.40 3  B 1 
+ATOM 302 O O2    . DC B 2 3  ? 0.934   -9.955  -4.755  1.00 81.83 3  B 1 
+ATOM 303 N N3    . DC B 2 3  ? -1.186  -9.488  -5.369  1.00 82.42 3  B 1 
+ATOM 304 C C4    . DC B 2 3  ? -2.502  -9.606  -5.126  1.00 82.61 3  B 1 
+ATOM 305 N N4    . DC B 2 3  ? -3.345  -9.039  -5.974  1.00 81.65 3  B 1 
+ATOM 306 C C5    . DC B 2 3  ? -2.977  -10.320 -3.977  1.00 81.74 3  B 1 
+ATOM 307 C C6    . DC B 2 3  ? -2.062  -10.870 -3.164  1.00 81.81 3  B 1 
+ATOM 308 P P     . DC B 2 4  ? 2.496   -11.008 1.073   1.00 79.73 4  B 1 
+ATOM 309 O OP1   . DC B 2 4  ? 3.591   -11.579 1.882   1.00 76.60 4  B 1 
+ATOM 310 O OP2   . DC B 2 4  ? 1.315   -10.429 1.752   1.00 78.02 4  B 1 
+ATOM 311 O "O5'" . DC B 2 4  ? 3.101   -9.896  0.097   1.00 80.86 4  B 1 
+ATOM 312 C "C5'" . DC B 2 4  ? 4.076   -10.273 -0.869  1.00 80.25 4  B 1 
+ATOM 313 C "C4'" . DC B 2 4  ? 4.514   -9.063  -1.680  1.00 83.01 4  B 1 
+ATOM 314 O "O4'" . DC B 2 4  ? 3.487   -8.703  -2.623  1.00 83.76 4  B 1 
+ATOM 315 C "C3'" . DC B 2 4  ? 4.797   -7.821  -0.832  1.00 83.69 4  B 1 
+ATOM 316 O "O3'" . DC B 2 4  ? 6.060   -7.275  -1.182  1.00 82.53 4  B 1 
+ATOM 317 C "C2'" . DC B 2 4  ? 3.651   -6.875  -1.169  1.00 83.25 4  B 1 
+ATOM 318 C "C1'" . DC B 2 4  ? 3.254   -7.306  -2.575  1.00 83.70 4  B 1 
+ATOM 319 N N1    . DC B 2 4  ? 1.828   -7.064  -2.910  1.00 84.60 4  B 1 
+ATOM 320 C C2    . DC B 2 4  ? 1.511   -6.378  -4.086  1.00 84.94 4  B 1 
+ATOM 321 O O2    . DC B 2 4  ? 2.421   -5.973  -4.818  1.00 84.25 4  B 1 
+ATOM 322 N N3    . DC B 2 4  ? 0.215   -6.166  -4.387  1.00 84.66 4  B 1 
+ATOM 323 C C4    . DC B 2 4  ? -0.760  -6.615  -3.585  1.00 84.92 4  B 1 
+ATOM 324 N N4    . DC B 2 4  ? -2.016  -6.384  -3.932  1.00 84.08 4  B 1 
+ATOM 325 C C5    . DC B 2 4  ? -0.453  -7.317  -2.379  1.00 84.13 4  B 1 
+ATOM 326 C C6    . DC B 2 4  ? 0.843   -7.522  -2.085  1.00 84.26 4  B 1 
+ATOM 327 P P     . DG B 2 5  ? 6.692   -6.066  -0.332  1.00 82.96 5  B 1 
+ATOM 328 O OP1   . DG B 2 5  ? 8.092   -6.406  0.007   1.00 79.54 5  B 1 
+ATOM 329 O OP2   . DG B 2 5  ? 5.757   -5.669  0.743   1.00 80.63 5  B 1 
+ATOM 330 O "O5'" . DG B 2 5  ? 6.709   -4.902  -1.435  1.00 83.16 5  B 1 
+ATOM 331 C "C5'" . DG B 2 5  ? 7.350   -5.125  -2.691  1.00 83.00 5  B 1 
+ATOM 332 C "C4'" . DG B 2 5  ? 7.216   -3.909  -3.585  1.00 85.08 5  B 1 
+ATOM 333 O "O4'" . DG B 2 5  ? 5.865   -3.797  -4.062  1.00 85.56 5  B 1 
+ATOM 334 C "C3'" . DG B 2 5  ? 7.546   -2.592  -2.884  1.00 85.94 5  B 1 
+ATOM 335 O "O3'" . DG B 2 5  ? 8.311   -1.757  -3.750  1.00 84.80 5  B 1 
+ATOM 336 C "C2'" . DG B 2 5  ? 6.182   -2.014  -2.560  1.00 85.79 5  B 1 
+ATOM 337 C "C1'" . DG B 2 5  ? 5.295   -2.551  -3.673  1.00 85.88 5  B 1 
+ATOM 338 N N9    . DG B 2 5  ? 3.908   -2.791  -3.269  1.00 86.65 5  B 1 
+ATOM 339 C C8    . DG B 2 5  ? 3.469   -3.417  -2.129  1.00 86.77 5  B 1 
+ATOM 340 N N7    . DG B 2 5  ? 2.168   -3.492  -2.052  1.00 86.42 5  B 1 
+ATOM 341 C C5    . DG B 2 5  ? 1.719   -2.871  -3.210  1.00 87.22 5  B 1 
+ATOM 342 C C6    . DG B 2 5  ? 0.393   -2.645  -3.688  1.00 87.29 5  B 1 
+ATOM 343 O O6    . DG B 2 5  ? -0.677  -2.962  -3.163  1.00 86.35 5  B 1 
+ATOM 344 N N1    . DG B 2 5  ? 0.384   -1.975  -4.905  1.00 86.75 5  B 1 
+ATOM 345 C C2    . DG B 2 5  ? 1.503   -1.567  -5.581  1.00 86.75 5  B 1 
+ATOM 346 N N2    . DG B 2 5  ? 1.302   -0.926  -6.739  1.00 86.55 5  B 1 
+ATOM 347 N N3    . DG B 2 5  ? 2.747   -1.777  -5.152  1.00 87.09 5  B 1 
+ATOM 348 C C4    . DG B 2 5  ? 2.777   -2.431  -3.967  1.00 87.18 5  B 1 
+ATOM 349 P P     . DT B 2 6  ? 8.856   -0.346  -3.237  1.00 83.20 6  B 1 
+ATOM 350 O OP1   . DT B 2 6  ? 10.193  -0.120  -3.825  1.00 80.28 6  B 1 
+ATOM 351 O OP2   . DT B 2 6  ? 8.690   -0.265  -1.764  1.00 80.97 6  B 1 
+ATOM 352 O "O5'" . DT B 2 6  ? 7.818   0.658   -3.913  1.00 83.47 6  B 1 
+ATOM 353 C "C5'" . DT B 2 6  ? 7.618   0.624   -5.320  1.00 82.38 6  B 1 
+ATOM 354 C "C4'" . DT B 2 6  ? 6.576   1.636   -5.745  1.00 84.37 6  B 1 
+ATOM 355 O "O4'" . DT B 2 6  ? 5.259   1.170   -5.378  1.00 85.11 6  B 1 
+ATOM 356 C "C3'" . DT B 2 6  ? 6.747   3.018   -5.106  1.00 85.24 6  B 1 
+ATOM 357 O "O3'" . DT B 2 6  ? 6.729   4.022   -6.116  1.00 84.25 6  B 1 
+ATOM 358 C "C2'" . DT B 2 6  ? 5.573   3.137   -4.154  1.00 85.13 6  B 1 
+ATOM 359 C "C1'" . DT B 2 6  ? 4.527   2.219   -4.773  1.00 85.22 6  B 1 
+ATOM 360 N N1    . DT B 2 6  ? 3.580   1.617   -3.820  1.00 86.05 6  B 1 
+ATOM 361 C C2    . DT B 2 6  ? 2.227   1.670   -4.103  1.00 86.22 6  B 1 
+ATOM 362 O O2    . DT B 2 6  ? 1.782   2.211   -5.110  1.00 85.42 6  B 1 
+ATOM 363 N N3    . DT B 2 6  ? 1.422   1.079   -3.178  1.00 85.72 6  B 1 
+ATOM 364 C C4    . DT B 2 6  ? 1.803   0.445   -2.020  1.00 85.94 6  B 1 
+ATOM 365 O O4    . DT B 2 6  ? 0.964   -0.055  -1.265  1.00 85.18 6  B 1 
+ATOM 366 C C5    . DT B 2 6  ? 3.232   0.428   -1.772  1.00 85.47 6  B 1 
+ATOM 367 C C7    . DT B 2 6  ? 3.766   -0.228  -0.543  1.00 84.77 6  B 1 
+ATOM 368 C C6    . DT B 2 6  ? 4.036   0.995   -2.680  1.00 85.69 6  B 1 
+ATOM 369 P P     . DG B 2 7  ? 6.982   5.556   -5.730  1.00 81.26 7  B 1 
+ATOM 370 O OP1   . DG B 2 7  ? 7.673   6.199   -6.864  1.00 77.55 7  B 1 
+ATOM 371 O OP2   . DG B 2 7  ? 7.574   5.645   -4.370  1.00 78.17 7  B 1 
+ATOM 372 O "O5'" . DG B 2 7  ? 5.481   6.110   -5.659  1.00 81.25 7  B 1 
+ATOM 373 C "C5'" . DG B 2 7  ? 4.618   5.953   -6.785  1.00 81.08 7  B 1 
+ATOM 374 C "C4'" . DG B 2 7  ? 3.242   6.538   -6.496  1.00 83.40 7  B 1 
+ATOM 375 O "O4'" . DG B 2 7  ? 2.503   5.662   -5.629  1.00 83.83 7  B 1 
+ATOM 376 C "C3'" . DG B 2 7  ? 3.287   7.906   -5.809  1.00 84.15 7  B 1 
+ATOM 377 O "O3'" . DG B 2 7  ? 2.431   8.809   -6.493  1.00 83.25 7  B 1 
+ATOM 378 C "C2'" . DG B 2 7  ? 2.815   7.615   -4.391  1.00 83.89 7  B 1 
+ATOM 379 C "C1'" . DG B 2 7  ? 1.918   6.399   -4.569  1.00 83.81 7  B 1 
+ATOM 380 N N9    . DG B 2 7  ? 1.826   5.529   -3.395  1.00 84.46 7  B 1 
+ATOM 381 C C8    . DG B 2 7  ? 2.859   5.067   -2.619  1.00 84.33 7  B 1 
+ATOM 382 N N7    . DG B 2 7  ? 2.464   4.301   -1.635  1.00 83.58 7  B 1 
+ATOM 383 C C5    . DG B 2 7  ? 1.080   4.253   -1.776  1.00 84.29 7  B 1 
+ATOM 384 C C6    . DG B 2 7  ? 0.093   3.580   -1.008  1.00 84.16 7  B 1 
+ATOM 385 O O6    . DG B 2 7  ? 0.246   2.849   -0.008  1.00 82.93 7  B 1 
+ATOM 386 N N1    . DG B 2 7  ? -1.191  3.808   -1.482  1.00 83.18 7  B 1 
+ATOM 387 C C2    . DG B 2 7  ? -1.496  4.593   -2.571  1.00 83.46 7  B 1 
+ATOM 388 N N2    . DG B 2 7  ? -2.776  4.710   -2.884  1.00 83.46 7  B 1 
+ATOM 389 N N3    . DG B 2 7  ? -0.586  5.223   -3.304  1.00 83.80 7  B 1 
+ATOM 390 C C4    . DG B 2 7  ? 0.682   5.009   -2.850  1.00 84.24 7  B 1 
+ATOM 391 P P     . DG B 2 8  ? 2.224   10.304  -5.985  1.00 83.35 8  B 1 
+ATOM 392 O OP1   . DG B 2 8  ? 2.064   11.168  -7.173  1.00 80.19 8  B 1 
+ATOM 393 O OP2   . DG B 2 8  ? 3.256   10.637  -4.974  1.00 80.52 8  B 1 
+ATOM 394 O "O5'" . DG B 2 8  ? 0.809   10.185  -5.242  1.00 83.11 8  B 1 
+ATOM 395 C "C5'" . DG B 2 8  ? -0.299  9.625   -5.936  1.00 82.86 8  B 1 
+ATOM 396 C "C4'" . DG B 2 8  ? -1.557  9.669   -5.087  1.00 84.86 8  B 1 
+ATOM 397 O "O4'" . DG B 2 8  ? -1.510  8.653   -4.069  1.00 85.32 8  B 1 
+ATOM 398 C "C3'" . DG B 2 8  ? -1.768  11.001  -4.364  1.00 85.41 8  B 1 
+ATOM 399 O "O3'" . DG B 2 8  ? -3.101  11.448  -4.564  1.00 84.54 8  B 1 
+ATOM 400 C "C2'" . DG B 2 8  ? -1.485  10.675  -2.909  1.00 85.27 8  B 1 
+ATOM 401 C "C1'" . DG B 2 8  ? -1.852  9.200   -2.814  1.00 85.25 8  B 1 
+ATOM 402 N N9    . DG B 2 8  ? -1.129  8.453   -1.776  1.00 86.07 8  B 1 
+ATOM 403 C C8    . DG B 2 8  ? 0.228   8.435   -1.553  1.00 86.07 8  B 1 
+ATOM 404 N N7    . DG B 2 8  ? 0.578   7.669   -0.551  1.00 85.69 8  B 1 
+ATOM 405 C C5    . DG B 2 8  ? -0.625  7.148   -0.085  1.00 86.29 8  B 1 
+ATOM 406 C C6    . DG B 2 8  ? -0.900  6.255   0.984   1.00 86.20 8  B 1 
+ATOM 407 O O6    . DG B 2 8  ? -0.091  5.721   1.748   1.00 85.15 8  B 1 
+ATOM 408 N N1    . DG B 2 8  ? -2.256  6.001   1.117   1.00 85.49 8  B 1 
+ATOM 409 C C2    . DG B 2 8  ? -3.239  6.536   0.323   1.00 85.70 8  B 1 
+ATOM 410 N N2    . DG B 2 8  ? -4.494  6.191   0.613   1.00 85.57 8  B 1 
+ATOM 411 N N3    . DG B 2 8  ? -3.007  7.367   -0.680  1.00 85.77 8  B 1 
+ATOM 412 C C4    . DG B 2 8  ? -1.678  7.632   -0.830  1.00 86.11 8  B 1 
+ATOM 413 P P     . DA B 2 9  ? -3.618  12.821  -3.957  1.00 85.55 9  B 1 
+ATOM 414 O OP1   . DA B 2 9  ? -4.400  13.524  -4.999  1.00 83.37 9  B 1 
+ATOM 415 O OP2   . DA B 2 9  ? -2.502  13.520  -3.289  1.00 83.31 9  B 1 
+ATOM 416 O "O5'" . DA B 2 9  ? -4.627  12.287  -2.839  1.00 84.83 9  B 1 
+ATOM 417 C "C5'" . DA B 2 9  ? -5.643  11.353  -3.198  1.00 84.46 9  B 1 
+ATOM 418 C "C4'" . DA B 2 9  ? -6.528  11.025  -2.005  1.00 85.77 9  B 1 
+ATOM 419 O "O4'" . DA B 2 9  ? -5.810  10.182  -1.082  1.00 86.04 9  B 1 
+ATOM 420 C "C3'" . DA B 2 9  ? -6.980  12.249  -1.214  1.00 85.82 9  B 1 
+ATOM 421 O "O3'" . DA B 2 9  ? -8.345  12.119  -0.853  1.00 84.90 9  B 1 
+ATOM 422 C "C2'" . DA B 2 9  ? -6.054  12.259  -0.017  1.00 85.84 9  B 1 
+ATOM 423 C "C1'" . DA B 2 9  ? -5.743  10.781  0.194   1.00 85.86 9  B 1 
+ATOM 424 N N9    . DA B 2 9  ? -4.409  10.523  0.744   1.00 86.79 9  B 1 
+ATOM 425 C C8    . DA B 2 9  ? -3.216  11.065  0.336   1.00 86.69 9  B 1 
+ATOM 426 N N7    . DA B 2 9  ? -2.183  10.625  1.003   1.00 86.38 9  B 1 
+ATOM 427 C C5    . DA B 2 9  ? -2.727  9.730   1.911   1.00 86.82 9  B 1 
+ATOM 428 C C6    . DA B 2 9  ? -2.161  8.923   2.915   1.00 86.80 9  B 1 
+ATOM 429 N N6    . DA B 2 9  ? -0.853  8.875   3.176   1.00 85.82 9  B 1 
+ATOM 430 N N1    . DA B 2 9  ? -2.987  8.154   3.655   1.00 86.12 9  B 1 
+ATOM 431 C C2    . DA B 2 9  ? -4.297  8.188   3.404   1.00 86.17 9  B 1 
+ATOM 432 N N3    . DA B 2 9  ? -4.954  8.908   2.478   1.00 86.29 9  B 1 
+ATOM 433 C C4    . DA B 2 9  ? -4.096  9.665   1.763   1.00 86.72 9  B 1 
+ATOM 434 P P     . DA B 2 10 ? -9.101  13.290  -0.071  1.00 85.82 10 B 1 
+ATOM 435 O OP1   . DA B 2 10 ? -10.467 13.415  -0.624  1.00 84.58 10 B 1 
+ATOM 436 O OP2   . DA B 2 10 ? -8.221  14.488  -0.023  1.00 84.58 10 B 1 
+ATOM 437 O "O5'" . DA B 2 10 ? -9.195  12.675  1.402   1.00 84.74 10 B 1 
+ATOM 438 C "C5'" . DA B 2 10 ? -9.797  11.393  1.587   1.00 83.93 10 B 1 
+ATOM 439 C "C4'" . DA B 2 10 ? -9.773  11.005  3.054   1.00 84.91 10 B 1 
+ATOM 440 O "O4'" . DA B 2 10 ? -8.433  10.643  3.448   1.00 84.98 10 B 1 
+ATOM 441 C "C3'" . DA B 2 10 ? -10.220 12.116  4.000   1.00 85.04 10 B 1 
+ATOM 442 O "O3'" . DA B 2 10 ? -11.109 11.588  4.976   1.00 83.62 10 B 1 
+ATOM 443 C "C2'" . DA B 2 10 ? -8.923  12.618  4.605   1.00 84.76 10 B 1 
+ATOM 444 C "C1'" . DA B 2 10 ? -8.026  11.381  4.583   1.00 84.83 10 B 1 
+ATOM 445 N N9    . DA B 2 10 ? -6.600  11.673  4.448   1.00 86.01 10 B 1 
+ATOM 446 C C8    . DA B 2 10 ? -6.000  12.542  3.578   1.00 85.92 10 B 1 
+ATOM 447 N N7    . DA B 2 10 ? -4.694  12.569  3.679   1.00 85.80 10 B 1 
+ATOM 448 C C5    . DA B 2 10 ? -4.413  11.663  4.681   1.00 86.24 10 B 1 
+ATOM 449 C C6    . DA B 2 10 ? -3.205  11.225  5.279   1.00 86.18 10 B 1 
+ATOM 450 N N6    . DA B 2 10 ? -2.002  11.672  4.910   1.00 85.14 10 B 1 
+ATOM 451 N N1    . DA B 2 10 ? -3.281  10.312  6.262   1.00 85.51 10 B 1 
+ATOM 452 C C2    . DA B 2 10 ? -4.475  9.859   6.633   1.00 85.49 10 B 1 
+ATOM 453 N N3    . DA B 2 10 ? -5.688  10.194  6.150   1.00 85.45 10 B 1 
+ATOM 454 C C4    . DA B 2 10 ? -5.576  11.104  5.167   1.00 85.87 10 B 1 
+ATOM 455 P P     . DA B 2 11 ? -11.795 12.540  6.060   1.00 85.47 11 B 1 
+ATOM 456 O OP1   . DA B 2 11 ? -13.201 12.105  6.236   1.00 84.21 11 B 1 
+ATOM 457 O OP2   . DA B 2 11 ? -11.504 13.955  5.711   1.00 84.01 11 B 1 
+ATOM 458 O "O5'" . DA B 2 11 ? -10.971 12.174  7.378   1.00 84.14 11 B 1 
+ATOM 459 C "C5'" . DA B 2 11 ? -10.890 10.816  7.806   1.00 83.35 11 B 1 
+ATOM 460 C "C4'" . DA B 2 11 ? -10.028 10.699  9.048   1.00 84.00 11 B 1 
+ATOM 461 O "O4'" . DA B 2 11 ? -8.637  10.863  8.696   1.00 83.89 11 B 1 
+ATOM 462 C "C3'" . DA B 2 11 ? -10.333 11.741  10.125  1.00 83.97 11 B 1 
+ATOM 463 O "O3'" . DA B 2 11 ? -10.395 11.108  11.401  1.00 82.39 11 B 1 
+ATOM 464 C "C2'" . DA B 2 11 ? -9.176  12.715  10.020  1.00 83.87 11 B 1 
+ATOM 465 C "C1'" . DA B 2 11 ? -8.032  11.846  9.519   1.00 84.15 11 B 1 
+ATOM 466 N N9    . DA B 2 11 ? -7.035  12.563  8.728   1.00 85.26 11 B 1 
+ATOM 467 C C8    . DA B 2 11 ? -7.238  13.442  7.692   1.00 85.19 11 B 1 
+ATOM 468 N N7    . DA B 2 11 ? -6.138  13.913  7.164   1.00 85.25 11 B 1 
+ATOM 469 C C5    . DA B 2 11 ? -5.130  13.304  7.896   1.00 85.77 11 B 1 
+ATOM 470 C C6    . DA B 2 11 ? -3.722  13.377  7.837   1.00 85.76 11 B 1 
+ATOM 471 N N6    . DA B 2 11 ? -3.064  14.140  6.966   1.00 84.77 11 B 1 
+ATOM 472 N N1    . DA B 2 11 ? -3.015  12.648  8.714   1.00 85.21 11 B 1 
+ATOM 473 C C2    . DA B 2 11 ? -3.663  11.882  9.596   1.00 85.19 11 B 1 
+ATOM 474 N N3    . DA B 2 11 ? -4.985  11.726  9.749   1.00 85.02 11 B 1 
+ATOM 475 C C4    . DA B 2 11 ? -5.669  12.472  8.859   1.00 85.55 11 B 1 
+ATOM 476 P P     . DC B 2 12 ? -10.797 11.955  12.689  1.00 83.54 12 B 1 
+ATOM 477 O OP1   . DC B 2 12 ? -11.569 11.080  13.589  1.00 82.73 12 B 1 
+ATOM 478 O OP2   . DC B 2 12 ? -11.373 13.248  12.261  1.00 82.47 12 B 1 
+ATOM 479 O "O5'" . DC B 2 12 ? -9.361  12.233  13.333  1.00 81.98 12 B 1 
+ATOM 480 C "C5'" . DC B 2 12 ? -8.510  11.145  13.659  1.00 80.71 12 B 1 
+ATOM 481 C "C4'" . DC B 2 12 ? -7.169  11.656  14.196  1.00 81.77 12 B 1 
+ATOM 482 O "O4'" . DC B 2 12 ? -6.385  12.201  13.120  1.00 81.65 12 B 1 
+ATOM 483 C "C3'" . DC B 2 12 ? -7.291  12.750  15.255  1.00 81.58 12 B 1 
+ATOM 484 O "O3'" . DC B 2 12 ? -6.517  12.423  16.403  1.00 79.48 12 B 1 
+ATOM 485 C "C2'" . DC B 2 12 ? -6.737  13.984  14.569  1.00 80.95 12 B 1 
+ATOM 486 C "C1'" . DC B 2 12 ? -5.770  13.402  13.551  1.00 81.72 12 B 1 
+ATOM 487 N N1    . DC B 2 12 ? -5.530  14.254  12.362  1.00 83.48 12 B 1 
+ATOM 488 C C2    . DC B 2 12 ? -4.210  14.542  11.973  1.00 84.06 12 B 1 
+ATOM 489 O O2    . DC B 2 12 ? -3.279  14.079  12.635  1.00 83.54 12 B 1 
+ATOM 490 N N3    . DC B 2 12 ? -3.989  15.318  10.898  1.00 83.75 12 B 1 
+ATOM 491 C C4    . DC B 2 12 ? -5.017  15.807  10.198  1.00 83.90 12 B 1 
+ATOM 492 N N4    . DC B 2 12 ? -4.741  16.569  9.137   1.00 83.30 12 B 1 
+ATOM 493 C C5    . DC B 2 12 ? -6.373  15.526  10.565  1.00 83.41 12 B 1 
+ATOM 494 C C6    . DC B 2 12 ? -6.576  14.751  11.646  1.00 83.83 12 B 1 
+#

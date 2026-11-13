@@ -1,0 +1,5 @@
+duplex,backbone,dH_kcal_per_mol,dS_cal_per_mol_K,dG37_kcal_per_mol,dG37_low,dG37_high,dG25_kcal_per_mol,Tm_C,Tm_low_C,Tm_high_C,Kd_25C_M,fraction_hybridised_25C,parameter_source
+ON1:ON2,DNA:DNA,-89.7,-247.398,-12.9695,-12.9695,-12.9695,-15.9383,51.5799,51.5799,51.5799,2.07554e-12,0.99856,SantaLucia 1998 unified NN + Owczarzy 2004 salt correction (trusted)
+mON1:ON2,2'-OMe:DNA,-109.1,-317.697,-10.5661,-12.7711,-8.05969,-14.3785,41.6865,34.5115,48.2809,2.88723e-11,0.994641,Sugimoto 1995 RNA:DNA hybrid NN + 2'-OMe / T->U increments (estimate)
+ON1:mON2,DNA:2'-OMe,-99.6,-281.489,-12.2961,-14.1415,-10.2562,-15.674,47.8081,41.1468,54.0824,3.24255e-12,0.998201,Sugimoto 1995 RNA:DNA hybrid NN + 2'-OMe / T->U increments (estimate)
+mON1:mON2,2'-OMe:2'-OMe,-115.24,-303.454,-21.1236,-24.8118,-17.5712,-24.7651,73.6596,62.1033,86.5315,7.03201e-19,0.999999,Xia 1998 RNA:RNA NN + 2'-OMe / T->U increments (estimate)

@@ -1,0 +1,76 @@
+system,backbone,seed,model,structure_file,mean_pLDDT,fold_cluster,intramolecular_wc_pairs,intramolecular_gu_pairs,radius_of_gyration_A,end_to_end_distance_A,stacked_step_fraction,standing_height_A,longest_dimension_A,interstrand_wc_pairs,twist_deg,rise_A,bend_deg,bp_per_turn,rise_axis_projection_A,x_displacement_A,minor_groove_width_A,major_groove_width_A,hollow_core_radius_A,helix_length_along_axis_A
+ss Capture ON,DNA,1,0,ss_capture_on_seed1_model0.cif,45.412,1,6,1,14.8367,9.34506,0.875,35.7919,45.4788,,,,,,,,,,,
+ss Capture ON,DNA,1,1,ss_capture_on_seed1_model1.cif,44.2795,1,5,1,15.0816,5.71351,0.916667,33.272,45.6437,,,,,,,,,,,
+ss Capture ON,DNA,1,2,ss_capture_on_seed1_model2.cif,44.6874,1,6,0,14.9107,6.12036,0.833333,34.0407,43.711,,,,,,,,,,,
+ss Capture ON,DNA,1,3,ss_capture_on_seed1_model3.cif,43.1053,1,7,1,15.6241,4.96223,0.916667,34.9164,47.3909,,,,,,,,,,,
+ss Capture ON,DNA,1,4,ss_capture_on_seed1_model4.cif,45.8634,2,7,0,14.1592,10.1202,0.833333,31.785,38.6297,,,,,,,,,,,
+ss Capture ON,DNA,2,0,ss_capture_on_seed2_model0.cif,42.9268,1,7,1,14.8667,6.65211,0.916667,32.7449,43.9675,,,,,,,,,,,
+ss Capture ON,DNA,2,1,ss_capture_on_seed2_model1.cif,46.1684,4,6,0,14.573,9.4274,0.833333,35.2498,41.3309,,,,,,,,,,,
+ss Capture ON,DNA,2,2,ss_capture_on_seed2_model2.cif,47.4172,3,8,1,13.0992,24.5922,0.875,28.6533,36.1092,,,,,,,,,,,
+ss Capture ON,DNA,2,3,ss_capture_on_seed2_model3.cif,43.7279,2,7,0,14.241,10.7608,0.875,31.2943,40.5588,,,,,,,,,,,
+ss Capture ON,DNA,2,4,ss_capture_on_seed2_model4.cif,42.3379,6,7,2,13.1085,17.9608,0.875,26.2211,37.0015,,,,,,,,,,,
+ss Capture ON,DNA,3,0,ss_capture_on_seed3_model0.cif,52.6965,5,7,0,14.3691,6.01653,0.791667,39.0517,39.8736,,,,,,,,,,,
+ss Capture ON,DNA,3,1,ss_capture_on_seed3_model1.cif,45.3261,1,7,1,15.145,6.25215,0.916667,36.9035,47.3649,,,,,,,,,,,
+ss Capture ON,DNA,3,2,ss_capture_on_seed3_model2.cif,43.4256,1,7,0,15.7867,5.81163,0.875,36.4277,47.9485,,,,,,,,,,,
+ss Capture ON,DNA,3,3,ss_capture_on_seed3_model3.cif,43.6701,2,8,0,13.6712,13.104,0.791667,28.7014,38.4924,,,,,,,,,,,
+ss Capture ON,DNA,3,4,ss_capture_on_seed3_model4.cif,45.3728,3,9,1,12.6608,23.1378,0.833333,31.2084,32.5442,,,,,,,,,,,
+ss Capture mON,2'-OMe,1,0,ss_capture_mon_seed1_model0.cif,68.3132,1,5,1,14.2297,10.1833,0.833333,34.8903,44.9204,,,,,,,,,,,
+ss Capture mON,2'-OMe,1,1,ss_capture_mon_seed1_model1.cif,66.9197,1,5,1,14.4915,12.8891,0.875,36.9072,46.6531,,,,,,,,,,,
+ss Capture mON,2'-OMe,1,2,ss_capture_mon_seed1_model2.cif,67.5847,1,5,1,14.2623,9.18418,0.791667,36.5952,45.3062,,,,,,,,,,,
+ss Capture mON,2'-OMe,1,3,ss_capture_mon_seed1_model3.cif,66.8679,1,5,1,14.4353,12.1878,0.833333,34.8857,46.5373,,,,,,,,,,,
+ss Capture mON,2'-OMe,1,4,ss_capture_mon_seed1_model4.cif,67.1223,1,5,1,14.1615,11.6306,0.833333,33.9979,45.3044,,,,,,,,,,,
+ss Capture mON,2'-OMe,2,0,ss_capture_mon_seed2_model0.cif,66.8512,1,5,1,14.3426,9.70915,0.791667,38.0247,45.9558,,,,,,,,,,,
+ss Capture mON,2'-OMe,2,1,ss_capture_mon_seed2_model1.cif,67.1711,1,6,1,14.1128,11.1895,0.833333,34.2055,44.5683,,,,,,,,,,,
+ss Capture mON,2'-OMe,2,2,ss_capture_mon_seed2_model2.cif,66.896,1,6,1,14.1193,12.4868,0.833333,34.1383,44.8786,,,,,,,,,,,
+ss Capture mON,2'-OMe,2,3,ss_capture_mon_seed2_model3.cif,64.6046,1,5,1,14.4278,12.1923,0.791667,35.2581,46.4154,,,,,,,,,,,
+ss Capture mON,2'-OMe,2,4,ss_capture_mon_seed2_model4.cif,64.4071,2,5,1,14.4945,8.47346,0.666667,34.636,44.9327,,,,,,,,,,,
+ss Capture mON,2'-OMe,3,0,ss_capture_mon_seed3_model0.cif,63.919,1,5,1,14.4869,12.1991,0.875,35.9243,45.9131,,,,,,,,,,,
+ss Capture mON,2'-OMe,3,1,ss_capture_mon_seed3_model1.cif,63.8705,1,5,1,14.499,12.5186,0.791667,35.5048,47.4239,,,,,,,,,,,
+ss Capture mON,2'-OMe,3,2,ss_capture_mon_seed3_model2.cif,63.3137,1,5,1,14.651,13.1309,0.791667,36.0274,47.3916,,,,,,,,,,,
+ss Capture mON,2'-OMe,3,3,ss_capture_mon_seed3_model3.cif,63.3447,1,5,1,14.4764,12.6905,0.833333,35.38,47.2435,,,,,,,,,,,
+ss Capture mON,2'-OMe,3,4,ss_capture_mon_seed3_model4.cif,63.3375,1,5,1,14.6013,11.6081,0.791667,35.46,46.9303,,,,,,,,,,,
+ss sxtA4,DNA,1,0,ss_sxta4_seed1_model0.cif,89.1989,1,8,2,13.7679,35.3584,0.833333,39.2155,40.8807,,,,,,,,,,,
+ss sxtA4,DNA,1,1,ss_sxta4_seed1_model1.cif,88.7344,1,8,0,14.0915,38.9249,0.833333,43.649,45.2695,,,,,,,,,,,
+ss sxtA4,DNA,1,2,ss_sxta4_seed1_model2.cif,88.231,1,8,1,14.1822,37.8775,0.875,42.2684,44.175,,,,,,,,,,,
+ss sxtA4,DNA,1,3,ss_sxta4_seed1_model3.cif,88.7017,1,7,2,13.8263,36.8979,0.875,40.7687,42.6508,,,,,,,,,,,
+ss sxtA4,DNA,1,4,ss_sxta4_seed1_model4.cif,88.7139,1,9,0,13.9444,37.5168,0.791667,41.8094,44.4722,,,,,,,,,,,
+ss sxtA4,DNA,2,0,ss_sxta4_seed2_model0.cif,89.8496,1,8,1,13.9205,37.2473,0.875,40.7502,42.1771,,,,,,,,,,,
+ss sxtA4,DNA,2,1,ss_sxta4_seed2_model1.cif,88.4356,1,9,1,13.7769,36.5522,0.833333,40.1036,41.9051,,,,,,,,,,,
+ss sxtA4,DNA,2,2,ss_sxta4_seed2_model2.cif,87.5976,1,7,2,13.9915,38.8434,0.833333,43.3176,44.9401,,,,,,,,,,,
+ss sxtA4,DNA,2,3,ss_sxta4_seed2_model3.cif,85.5342,1,7,1,14.2046,39.0261,0.833333,42.8706,45.1612,,,,,,,,,,,
+ss sxtA4,DNA,2,4,ss_sxta4_seed2_model4.cif,88.1371,1,8,2,13.7358,36.3503,0.833333,41.2453,42.4607,,,,,,,,,,,
+ss sxtA4,DNA,3,0,ss_sxta4_seed3_model0.cif,89.0278,1,8,0,14.0314,37.2303,0.833333,41.0966,43.2211,,,,,,,,,,,
+ss sxtA4,DNA,3,1,ss_sxta4_seed3_model1.cif,89.5013,1,8,2,14.0515,37.8836,0.833333,42.5625,44.06,,,,,,,,,,,
+ss sxtA4,DNA,3,2,ss_sxta4_seed3_model2.cif,88.7926,1,9,1,14.0978,38.5297,0.833333,43.1572,44.7802,,,,,,,,,,,
+ss sxtA4,DNA,3,3,ss_sxta4_seed3_model3.cif,88.5882,1,8,1,14.1474,39.0939,0.833333,43.822,45.4105,,,,,,,,,,,
+ss sxtA4,DNA,3,4,ss_sxta4_seed3_model4.cif,85.6644,1,7,1,13.6746,35.1012,0.833333,37.9196,40.5462,,,,,,,,,,,
+Capture ON:sxtA4,DNA:DNA,1,0,duplex_capture_on_sxta4_seed1_model0.cif,88.4451,,,,,,,,,25,35.8685,3.32359,1.84745,10.0367,3.31948,3.29388,6.71773,11.78,1.10263,84.0544
+Capture ON:sxtA4,DNA:DNA,1,1,duplex_capture_on_sxta4_seed1_model1.cif,87.7344,,,,,,,,,25,35.4651,3.35131,1.9478,10.1508,3.34919,3.40462,6.85132,12.1224,0.368394,85.0629
+Capture ON:sxtA4,DNA:DNA,1,2,duplex_capture_on_sxta4_seed1_model2.cif,88.0476,,,,,,,,,25,35.5192,3.30129,1.93651,10.1354,3.28742,3.45866,6.78969,11.8185,0.729971,82.5946
+Capture ON:sxtA4,DNA:DNA,1,3,duplex_capture_on_sxta4_seed1_model3.cif,87.2505,,,,,,,,,25,35.7419,3.28043,2.03498,10.0722,3.27762,3.36534,6.56602,11.7962,0.759887,83.089
+Capture ON:sxtA4,DNA:DNA,1,4,duplex_capture_on_sxta4_seed1_model4.cif,85.0826,,,,,,,,,25,36.0167,3.28488,1.65598,9.99535,3.27684,3.44815,6.74167,11.3765,0.0992141,83.7543
+Capture ON:sxtA4,DNA:DNA,2,0,duplex_capture_on_sxta4_seed2_model0.cif,88.8472,,,,,,,,,25,35.446,3.29061,1.93029,10.1563,3.28294,3.38615,6.72866,11.9714,0.640491,83.502
+Capture ON:sxtA4,DNA:DNA,2,1,duplex_capture_on_sxta4_seed2_model1.cif,87.8066,,,,,,,,,25,36.0545,3.33402,1.94131,9.98489,3.33433,3.2436,6.60992,11.9067,0.937946,84.905
+Capture ON:sxtA4,DNA:DNA,2,2,duplex_capture_on_sxta4_seed2_model2.cif,88.454,,,,,,,,,25,35.3858,3.27161,1.91697,10.1736,3.25947,3.73977,6.50076,11.8401,0.624311,81.9565
+Capture ON:sxtA4,DNA:DNA,2,3,duplex_capture_on_sxta4_seed2_model3.cif,88.3216,,,,,,,,,25,35.8007,3.25645,2.25345,10.0557,3.24242,3.50361,6.34298,11.8562,0.172746,83.7242
+Capture ON:sxtA4,DNA:DNA,2,4,duplex_capture_on_sxta4_seed2_model4.cif,86.2041,,,,,,,,,25,35.7924,3.2648,1.91326,10.058,3.25964,3.57525,6.53654,11.6087,0.121273,82.9861
+Capture ON:sxtA4,DNA:DNA,3,0,duplex_capture_on_sxta4_seed3_model0.cif,86.2344,,,,,,,,,25,35.1496,3.32113,1.72068,10.2419,3.32143,3.69804,6.81892,12.0255,0.26873,83.5664
+Capture ON:sxtA4,DNA:DNA,3,1,duplex_capture_on_sxta4_seed3_model1.cif,87.3487,,,,,,,,,25,35.8519,3.29782,2.12375,10.0413,3.2836,3.53439,6.55864,11.847,0.251042,83.9605
+Capture ON:sxtA4,DNA:DNA,3,2,duplex_capture_on_sxta4_seed3_model2.cif,87.1052,,,,,,,,,25,35.4831,3.31976,1.85739,10.1457,3.31618,3.56254,6.67051,12.1012,0.387454,85.6375
+Capture ON:sxtA4,DNA:DNA,3,3,duplex_capture_on_sxta4_seed3_model3.cif,87.3491,,,,,,,,,25,35.7147,3.28278,1.80819,10.0799,3.27883,3.4788,6.6395,11.6764,0.768662,82.7348
+Capture ON:sxtA4,DNA:DNA,3,4,duplex_capture_on_sxta4_seed3_model4.cif,83.7205,,,,,,,,,25,35.6357,3.23369,1.6295,10.1022,3.21317,3.77895,6.69067,11.2132,0.403701,83.6637
+Capture mON:sxtA4,2'-OMe:DNA,1,0,duplex_capture_mon_sxta4_seed1_model0.cif,96.0111,,,,,,,,,25,31.2502,2.76708,6.08468,11.5199,2.7642,7.12243,9.91174,9.26493,1.19747,74.2864
+Capture mON:sxtA4,2'-OMe:DNA,1,1,duplex_capture_mon_sxta4_seed1_model1.cif,95.8661,,,,,,,,,25,30.7504,2.7505,6.12069,11.7072,2.7585,7.32022,9.88084,9.81256,1.76122,73.4569
+Capture mON:sxtA4,2'-OMe:DNA,1,2,duplex_capture_mon_sxta4_seed1_model2.cif,95.6009,,,,,,,,,25,31.2082,2.78905,6.05286,11.5354,2.78338,7.15122,9.86881,9.45152,0.585817,73.9448
+Capture mON:sxtA4,2'-OMe:DNA,1,3,duplex_capture_mon_sxta4_seed1_model3.cif,95.7183,,,,,,,,,25,31.2649,2.77669,6.1633,11.5145,2.76683,7.06092,9.92381,9.22809,2.27971,73.9453
+Capture mON:sxtA4,2'-OMe:DNA,1,4,duplex_capture_mon_sxta4_seed1_model4.cif,95.4004,,,,,,,,,25,31.068,2.77188,5.94099,11.5875,2.80244,7.11961,9.89713,9.39964,1.89568,75.03
+Capture mON:sxtA4,2'-OMe:DNA,2,0,duplex_capture_mon_sxta4_seed2_model0.cif,95.4612,,,,,,,,,25,31.0635,2.78729,6.01601,11.5892,2.81013,7.13101,9.95285,9.49803,1.56179,75.0551
+Capture mON:sxtA4,2'-OMe:DNA,2,1,duplex_capture_mon_sxta4_seed2_model1.cif,95.3165,,,,,,,,,25,31.0863,2.78137,6.05784,11.5807,2.8017,7.15022,9.88649,9.48284,0.86336,74.9907
+Capture mON:sxtA4,2'-OMe:DNA,2,2,duplex_capture_mon_sxta4_seed2_model2.cif,95.3948,,,,,,,,,25,31.4297,2.77186,5.9313,11.4541,2.74301,7.0709,9.8539,9.11246,1.18848,73.8158
+Capture mON:sxtA4,2'-OMe:DNA,2,3,duplex_capture_mon_sxta4_seed2_model3.cif,95.3689,,,,,,,,,25,31.0566,2.79765,5.95599,11.5918,2.79137,7.22096,9.85924,9.77026,1.18505,74.3727
+Capture mON:sxtA4,2'-OMe:DNA,2,4,duplex_capture_mon_sxta4_seed2_model4.cif,95.0684,,,,,,,,,25,31.0361,2.78558,5.9446,11.5994,2.74107,7.17537,9.88809,9.47795,1.15614,72.656
+Capture mON:sxtA4,2'-OMe:DNA,3,0,duplex_capture_mon_sxta4_seed3_model0.cif,96.0327,,,,,,,,,25,31.251,2.76929,6.22618,11.5196,2.74083,7.16834,9.92466,9.22306,1.45577,73.0718
+Capture mON:sxtA4,2'-OMe:DNA,3,1,duplex_capture_mon_sxta4_seed3_model1.cif,95.9279,,,,,,,,,25,31.0652,2.78405,6.1592,11.5885,2.75476,7.20208,9.93808,9.46236,0.976409,73.7435
+Capture mON:sxtA4,2'-OMe:DNA,3,2,duplex_capture_mon_sxta4_seed3_model2.cif,95.4773,,,,,,,,,25,31.1333,2.7737,6.01768,11.5632,2.77915,7.17883,9.88205,9.45841,1.6885,73.8798
+Capture mON:sxtA4,2'-OMe:DNA,3,3,duplex_capture_mon_sxta4_seed3_model3.cif,95.4548,,,,,,,,,25,31.114,2.77633,6.11122,11.5704,2.7686,7.13293,9.92573,9.32932,1.53092,73.9045
+Capture mON:sxtA4,2'-OMe:DNA,3,4,duplex_capture_mon_sxta4_seed3_model4.cif,94.9132,,,,,,,,,25,31.0205,2.80535,5.98654,11.6052,2.82058,7.04226,9.83321,9.73308,1.7639,75.193

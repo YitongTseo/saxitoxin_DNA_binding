@@ -1,0 +1,10 @@
+system,fold_cluster,n_models,fraction_of_models,medoid_structure,dot_bracket,wc_pairs,gu_pairs,mean_pLDDT,sequence_5to3,af3_consensus_dot_bracket
+ss Capture ON,1,7,0.466667,ss_capture_on_seed3_model1.cif,((...)).((.(((...).))..)),7,1,45.3261,ACGCCGTCGCACACGTAGGTGATGT,........(((((((..))))).))
+ss Capture ON,2,3,0.2,ss_capture_on_seed2_model3.cif,..((....))((((....))).)..,7,0,43.7279,ACGCCGTCGCACACGTAGGTGATGT,........(((((((..))))).))
+ss Capture ON,3,2,0.133333,ss_capture_on_seed2_model2.cif,((([.(.[)[[[.)))...]]].]],8,1,47.4172,ACGCCGTCGCACACGTAGGTGATGT,........(((((((..))))).))
+ss Capture ON,4,1,0.0666667,ss_capture_on_seed2_model1.cif,.(......)(.(((...).))..).,6,0,46.1684,ACGCCGTCGCACACGTAGGTGATGT,........(((((((..))))).))
+ss Capture ON,5,1,0.0666667,ss_capture_on_seed3_model0.cif,..((....))((((....))))...,7,0,52.6965,ACGCCGTCGCACACGTAGGTGATGT,........(((((((..))))).))
+ss Capture ON,6,1,0.0666667,ss_capture_on_seed2_model4.cif,..(((..))[((((...)).)))].,7,2,42.3379,ACGCCGTCGCACACGTAGGTGATGT,........(((((((..))))).))
+ss Capture mON,1,14,0.933333,ss_capture_mon_seed1_model3.cif,.(((((.((....)).)))))....,5,1,66.8679,ACGCCGUCGCACACGUAGGUGAUGU,.(((((.((....)).)))))....
+ss Capture mON,2,1,0.0666667,ss_capture_mon_seed2_model4.cif,.((((..((....))..))))....,5,1,64.4071,ACGCCGUCGCACACGUAGGUGAUGU,.(((((.((....)).)))))....
+ss sxtA4,1,15,1,ss_sxta4_seed3_model2.cif,(((.[.[[[..[))).]]].]]...,9,1,88.7926,ACATCACCTACGTGTGCGACGGCGT,(((([.[[.[)[))).]]].]]...

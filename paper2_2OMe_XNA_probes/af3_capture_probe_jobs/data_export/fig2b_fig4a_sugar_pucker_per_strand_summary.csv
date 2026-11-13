@@ -1,0 +1,8 @@
+system,backbone,strand,strand_chemistry,n_residues,pucker_P_median_deg,pucker_P_q25_deg,pucker_P_q75_deg,percent_north_C3endo_family,percent_south_C2endo_family,delta_median_deg,chi_median_deg,mean_pLDDT
+ss Capture ON,DNA,Capture ON,DNA,375,148.548,139.149,157.457,0.266667,90.6667,133.428,-109.284,45.0945
+ss Capture mON,2'-OMe,Capture mON,2'-OMe,375,11.4566,8.97858,14.2074,94.4,5.06667,78.9481,-163.533,65.6349
+ss sxtA4,DNA,sxtA4,DNA,375,138.002,124.43,146.523,5.33333,72.8,127.408,-118.413,88.3139
+Capture ON:sxtA4,DNA:DNA,Capture ON,DNA,375,162.939,160.16,165.802,0,100,140.292,-111.888,87.1751
+Capture ON:sxtA4,DNA:DNA,sxtA4,DNA,375,163.307,160.421,165.966,0,100,140.428,-111.706,87.2184
+Capture mON:sxtA4,2'-OMe:DNA,Capture mON,2'-OMe,375,16.5032,13.9114,19.6208,100,0,77.5083,-164.941,95.3175
+Capture mON:sxtA4,2'-OMe:DNA,sxtA4,DNA,375,18.2693,16.96,20.3758,99.4667,0.266667,81.4242,-160.039,95.7508
