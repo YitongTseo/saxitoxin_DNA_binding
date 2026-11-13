@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Unpacked AlphaFold Server output: byte-for-byte copies of the zips next to them.
+# Recreate with paper2_2OMe_XNA_probes/unpack_raw.sh
+paper2_2OMe_XNA_probes/XNA_AF3_Structures/unz_*/
+paper2_2OMe_XNA_probes/af3_duplex_jobs/unz/
+paper2_2OMe_XNA_probes/af3_capture_probe_jobs/unz/
