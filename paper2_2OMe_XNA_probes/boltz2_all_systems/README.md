@@ -11,6 +11,10 @@ with one model, measured the same way, and drawn to scale. **Results and caveats
 | [`figures/fig_distributions.png`](figures/fig_distributions.png) (`.pdf`) | Fig. 2: distributions of size over the 15 models of each system, against AlphaFold 3 where it exists |
 | [`data_export/`](data_export) | The numbers behind both, as CSV, with a README |
 
+![Fig. 1: all 17 systems standing on the electrode at one scale, with the duplexes superposed](figures/fig_structures.png)
+
+![Fig. 2: distributions of size over the 15 models of each system, against AlphaFold 3 where it exists](figures/fig_distributions.png)
+
 ## Why Boltz-2
 
 The AlphaFold Server cannot express the partially modified probes: its LNA list is empty, its
