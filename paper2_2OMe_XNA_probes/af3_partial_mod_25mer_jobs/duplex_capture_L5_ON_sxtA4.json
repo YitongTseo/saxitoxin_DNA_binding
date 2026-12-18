@@ -1,0 +1,48 @@
+{
+  "name": "duplex_capture_L5_ON_sxtA4",
+  "modelSeeds": [
+    1,
+    2,
+    3
+  ],
+  "sequences": [
+    {
+      "dna": {
+        "id": "A",
+        "sequence": "ACGCCGTCGCACACGTAGGTGATGT",
+        "modifications": [
+          {
+            "modificationType": "LCG",
+            "basePosition": 21
+          },
+          {
+            "modificationType": "LCA",
+            "basePosition": 22
+          },
+          {
+            "modificationType": "TLN",
+            "basePosition": 23
+          },
+          {
+            "modificationType": "LCG",
+            "basePosition": 24
+          },
+          {
+            "modificationType": "TLN",
+            "basePosition": 25
+          }
+        ],
+        "description": "Capture probe, 25 nt: DNA 1-20, LNA 21-25 (3' terminal five). 5'-thiol-C6 linker not modelled."
+      }
+    },
+    {
+      "dna": {
+        "id": "B",
+        "sequence": "ACATCACCTACGTGTGCGACGGCGT",
+        "description": "sxtA4 target, DNA"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 4
+}

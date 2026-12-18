@@ -1,0 +1,66 @@
+[
+  {
+    "name": "ss_mON1",
+    "modelSeeds": [],
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GUUUCCACGGGA",
+          "count": 1,
+          "modifications": [
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 1
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 2
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 3
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 4
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 5
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 6
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 7
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 8
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 9
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 10
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 11
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 12
+            }
+          ]
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]

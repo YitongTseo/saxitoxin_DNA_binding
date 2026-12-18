@@ -1,0 +1,16 @@
+[
+  {
+    "name": "ss_ON1",
+    "modelSeeds": [],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "GTTTCCACGGGA",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]

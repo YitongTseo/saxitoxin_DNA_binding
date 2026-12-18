@@ -1,0 +1,180 @@
+[
+  {
+    "name": "ss_capture_L5_ON",
+    "modelSeeds": [
+      1,
+      2,
+      3
+    ],
+    "sequences": [
+      {
+        "dna": {
+          "id": "A",
+          "sequence": "ACGCCGTCGCACACGTAGGTGATGT",
+          "modifications": [
+            {
+              "modificationType": "LCG",
+              "basePosition": 21
+            },
+            {
+              "modificationType": "LCA",
+              "basePosition": 22
+            },
+            {
+              "modificationType": "TLN",
+              "basePosition": 23
+            },
+            {
+              "modificationType": "LCG",
+              "basePosition": 24
+            },
+            {
+              "modificationType": "TLN",
+              "basePosition": 25
+            }
+          ],
+          "description": "Capture probe, 25 nt: DNA 1-20, LNA 21-25 (3' terminal five). 5'-thiol-C6 linker not modelled."
+        }
+      }
+    ],
+    "dialect": "alphafold3",
+    "version": 4
+  },
+  {
+    "name": "ss_capture_m5_ON",
+    "modelSeeds": [
+      1,
+      2,
+      3
+    ],
+    "sequences": [
+      {
+        "dna": {
+          "id": "A",
+          "sequence": "ACGCCGTCGCACACGTAGGTGATGT",
+          "modifications": [
+            {
+              "modificationType": "OMG",
+              "basePosition": 21
+            },
+            {
+              "modificationType": "A2M",
+              "basePosition": 22
+            },
+            {
+              "modificationType": "OMU",
+              "basePosition": 23
+            },
+            {
+              "modificationType": "OMG",
+              "basePosition": 24
+            },
+            {
+              "modificationType": "OMU",
+              "basePosition": 25
+            }
+          ],
+          "description": "Capture probe, 25 nt: DNA 1-20, 2'-O-methyl RNA 21-25 (3' terminal five). 5'-thiol-C6 linker not modelled."
+        }
+      }
+    ],
+    "dialect": "alphafold3",
+    "version": 4
+  },
+  {
+    "name": "duplex_capture_L5_ON_sxtA4",
+    "modelSeeds": [
+      1,
+      2,
+      3
+    ],
+    "sequences": [
+      {
+        "dna": {
+          "id": "A",
+          "sequence": "ACGCCGTCGCACACGTAGGTGATGT",
+          "modifications": [
+            {
+              "modificationType": "LCG",
+              "basePosition": 21
+            },
+            {
+              "modificationType": "LCA",
+              "basePosition": 22
+            },
+            {
+              "modificationType": "TLN",
+              "basePosition": 23
+            },
+            {
+              "modificationType": "LCG",
+              "basePosition": 24
+            },
+            {
+              "modificationType": "TLN",
+              "basePosition": 25
+            }
+          ],
+          "description": "Capture probe, 25 nt: DNA 1-20, LNA 21-25 (3' terminal five). 5'-thiol-C6 linker not modelled."
+        }
+      },
+      {
+        "dna": {
+          "id": "B",
+          "sequence": "ACATCACCTACGTGTGCGACGGCGT",
+          "description": "sxtA4 target, DNA"
+        }
+      }
+    ],
+    "dialect": "alphafold3",
+    "version": 4
+  },
+  {
+    "name": "duplex_capture_m5_ON_sxtA4",
+    "modelSeeds": [
+      1,
+      2,
+      3
+    ],
+    "sequences": [
+      {
+        "dna": {
+          "id": "A",
+          "sequence": "ACGCCGTCGCACACGTAGGTGATGT",
+          "modifications": [
+            {
+              "modificationType": "OMG",
+              "basePosition": 21
+            },
+            {
+              "modificationType": "A2M",
+              "basePosition": 22
+            },
+            {
+              "modificationType": "OMU",
+              "basePosition": 23
+            },
+            {
+              "modificationType": "OMG",
+              "basePosition": 24
+            },
+            {
+              "modificationType": "OMU",
+              "basePosition": 25
+            }
+          ],
+          "description": "Capture probe, 25 nt: DNA 1-20, 2'-O-methyl RNA 21-25 (3' terminal five). 5'-thiol-C6 linker not modelled."
+        }
+      },
+      {
+        "dna": {
+          "id": "B",
+          "sequence": "ACATCACCTACGTGTGCGACGGCGT",
+          "description": "sxtA4 target, DNA"
+        }
+      }
+    ],
+    "dialect": "alphafold3",
+    "version": 4
+  }
+]

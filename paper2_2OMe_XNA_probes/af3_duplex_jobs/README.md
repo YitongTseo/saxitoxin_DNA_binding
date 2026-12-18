@@ -48,6 +48,30 @@ Each 2′-OMe strand is submitted as an `rnaSequence` with all 12 positions carr
 2′-O-methyl component (`CCD_OMG` / `CCD_OMC` / `CCD_OMU` / `CCD_A2M`), matching the convention
 used in `../XNA_AF3_Structures/af3_2OMe_server.json`.
 
+## The four single-strand jobs
+
+The same four strands on their own, for the single-strand reference structures (and for the
+noninteracting-single-strand CD comparison):
+
+| File | Strand | Entity |
+|---|---|---|
+| `ss_ON1.json` | ON1 | `dnaSequence` |
+| `ss_ON2.json` | ON2 | `dnaSequence` |
+| `ss_mON1.json` | mON1 | `rnaSequence`, 12 × 2′-OMe |
+| `ss_mON2.json` | mON2 | `rnaSequence`, 12 × 2′-OMe |
+| `all_four_single_strands.json` | all four jobs in one upload, `modelSeeds: []` | |
+| `all_four_single_strands_5reps_seeds-1-2-3-4-5.json` | **the one to upload**: 20 jobs, 4 strands × seeds 1–5 | |
+
+Written by `make_af3_ss_jobs.py`, same chemistry conventions as the duplexes. The server takes
+only one seed per job, so replicates are separate jobs: 4 strands × 5 seeds × 5 models = 100
+models, matching the duplexes, whose finished runs used seeds 1–5 explicitly (confirmed from the
+`*_job_request.json` in `unz/`). The `modelSeeds: []` files are the alternative — upload one of
+them five times and let the server randomise instead.
+
+A 12-mer single strand is a *hard* target: it has no defined fold, so expect low pLDDT and models
+that disagree with each other. That is the honest answer, not a failure — report the spread rather
+than a single "structure", and treat these mainly as the reference state for the duplexes.
+
 ## Two decisions worth knowing about
 
 **1. The SH-C6 linker is dropped.** The AF3 server has no CCD component for a 5′-hexanethiol

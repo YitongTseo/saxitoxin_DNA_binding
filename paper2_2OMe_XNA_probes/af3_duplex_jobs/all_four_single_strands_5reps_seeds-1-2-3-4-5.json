@@ -1,0 +1,822 @@
+[
+  {
+    "name": "ss_ON1_seed1",
+    "modelSeeds": [
+      1
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "GTTTCCACGGGA",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_ON1_seed2",
+    "modelSeeds": [
+      2
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "GTTTCCACGGGA",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_ON1_seed3",
+    "modelSeeds": [
+      3
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "GTTTCCACGGGA",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_ON1_seed4",
+    "modelSeeds": [
+      4
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "GTTTCCACGGGA",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_ON1_seed5",
+    "modelSeeds": [
+      5
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "GTTTCCACGGGA",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_ON2_seed1",
+    "modelSeeds": [
+      1
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "TCCCGTGGAAAC",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_ON2_seed2",
+    "modelSeeds": [
+      2
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "TCCCGTGGAAAC",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_ON2_seed3",
+    "modelSeeds": [
+      3
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "TCCCGTGGAAAC",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_ON2_seed4",
+    "modelSeeds": [
+      4
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "TCCCGTGGAAAC",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_ON2_seed5",
+    "modelSeeds": [
+      5
+    ],
+    "sequences": [
+      {
+        "dnaSequence": {
+          "sequence": "TCCCGTGGAAAC",
+          "count": 1
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_mON1_seed1",
+    "modelSeeds": [
+      1
+    ],
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GUUUCCACGGGA",
+          "count": 1,
+          "modifications": [
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 1
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 2
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 3
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 4
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 5
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 6
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 7
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 8
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 9
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 10
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 11
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 12
+            }
+          ]
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_mON1_seed2",
+    "modelSeeds": [
+      2
+    ],
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GUUUCCACGGGA",
+          "count": 1,
+          "modifications": [
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 1
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 2
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 3
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 4
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 5
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 6
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 7
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 8
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 9
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 10
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 11
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 12
+            }
+          ]
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_mON1_seed3",
+    "modelSeeds": [
+      3
+    ],
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GUUUCCACGGGA",
+          "count": 1,
+          "modifications": [
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 1
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 2
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 3
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 4
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 5
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 6
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 7
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 8
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 9
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 10
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 11
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 12
+            }
+          ]
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_mON1_seed4",
+    "modelSeeds": [
+      4
+    ],
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GUUUCCACGGGA",
+          "count": 1,
+          "modifications": [
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 1
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 2
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 3
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 4
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 5
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 6
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 7
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 8
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 9
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 10
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 11
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 12
+            }
+          ]
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_mON1_seed5",
+    "modelSeeds": [
+      5
+    ],
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "GUUUCCACGGGA",
+          "count": 1,
+          "modifications": [
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 1
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 2
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 3
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 4
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 5
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 6
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 7
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 8
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 9
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 10
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 11
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 12
+            }
+          ]
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_mON2_seed1",
+    "modelSeeds": [
+      1
+    ],
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "UCCCGUGGAAAC",
+          "count": 1,
+          "modifications": [
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 1
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 2
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 3
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 4
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 5
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 6
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 7
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 8
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 9
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 10
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 11
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 12
+            }
+          ]
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_mON2_seed2",
+    "modelSeeds": [
+      2
+    ],
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "UCCCGUGGAAAC",
+          "count": 1,
+          "modifications": [
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 1
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 2
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 3
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 4
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 5
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 6
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 7
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 8
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 9
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 10
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 11
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 12
+            }
+          ]
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_mON2_seed3",
+    "modelSeeds": [
+      3
+    ],
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "UCCCGUGGAAAC",
+          "count": 1,
+          "modifications": [
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 1
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 2
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 3
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 4
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 5
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 6
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 7
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 8
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 9
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 10
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 11
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 12
+            }
+          ]
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_mON2_seed4",
+    "modelSeeds": [
+      4
+    ],
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "UCCCGUGGAAAC",
+          "count": 1,
+          "modifications": [
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 1
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 2
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 3
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 4
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 5
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 6
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 7
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 8
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 9
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 10
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 11
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 12
+            }
+          ]
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "ss_mON2_seed5",
+    "modelSeeds": [
+      5
+    ],
+    "sequences": [
+      {
+        "rnaSequence": {
+          "sequence": "UCCCGUGGAAAC",
+          "count": 1,
+          "modifications": [
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 1
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 2
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 3
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 4
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 5
+            },
+            {
+              "modificationType": "CCD_OMU",
+              "basePosition": 6
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 7
+            },
+            {
+              "modificationType": "CCD_OMG",
+              "basePosition": 8
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 9
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 10
+            },
+            {
+              "modificationType": "CCD_A2M",
+              "basePosition": 11
+            },
+            {
+              "modificationType": "CCD_OMC",
+              "basePosition": 12
+            }
+          ]
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]
