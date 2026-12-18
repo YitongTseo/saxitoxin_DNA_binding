@@ -1,0 +1,20 @@
+# Capture m5-ON : sxtA4. Probe is DNA 1-20 + 2'-OMe 21-25; target is plain DNA.
+version: 1
+sequences:
+  - dna:
+      id: A
+      sequence: ACGCCGTCGCACACGTAGGTGATGT
+      modifications:
+        - position: 21
+          ccd: OMG
+        - position: 22
+          ccd: A2M
+        - position: 23
+          ccd: OMU
+        - position: 24
+          ccd: OMG
+        - position: 25
+          ccd: OMU
+  - dna:
+      id: B
+      sequence: ACATCACCTACGTGTGCGACGGCGT

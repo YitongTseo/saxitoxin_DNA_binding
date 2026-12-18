@@ -1,0 +1,18 @@
+# Capture m5-ON, free: DNA 1-20 + 2'-O-methyl 21-25 (mGmAmU mGmU).
+# 5'-thiol-C6 linker not modelled.
+version: 1
+sequences:
+  - dna:
+      id: A
+      sequence: ACGCCGTCGCACACGTAGGTGATGT
+      modifications:
+        - position: 21
+          ccd: OMG
+        - position: 22
+          ccd: A2M
+        - position: 23
+          ccd: OMU
+        - position: 24
+          ccd: OMG
+        - position: 25
+          ccd: OMU

@@ -1,0 +1,21 @@
+# Capture L5-ON : sxtA4. Probe is DNA 1-20 + LNA 21-25; target is plain DNA.
+# sxtA4 is the exact reverse complement of the probe: 25/25 Watson-Crick.
+version: 1
+sequences:
+  - dna:
+      id: A
+      sequence: ACGCCGTCGCACACGTAGGTGATGT
+      modifications:
+        - position: 21
+          ccd: LCG
+        - position: 22
+          ccd: LCA
+        - position: 23
+          ccd: TLN
+        - position: 24
+          ccd: LCG
+        - position: 25
+          ccd: TLN
+  - dna:
+      id: B
+      sequence: ACATCACCTACGTGTGCGACGGCGT

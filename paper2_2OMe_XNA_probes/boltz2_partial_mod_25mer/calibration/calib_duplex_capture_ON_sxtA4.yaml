@@ -1,0 +1,11 @@
+# Capture ON : sxtA4 -- plain DNA duplex.
+# Calibration only: compare with the AlphaFold 3 models in
+# ../af3_capture_probe_jobs/structures/duplex_capture_on_sxta4_*.cif.
+version: 1
+sequences:
+  - dna:
+      id: A
+      sequence: ACGCCGTCGCACACGTAGGTGATGT
+  - dna:
+      id: B
+      sequence: ACATCACCTACGTGTGCGACGGCGT

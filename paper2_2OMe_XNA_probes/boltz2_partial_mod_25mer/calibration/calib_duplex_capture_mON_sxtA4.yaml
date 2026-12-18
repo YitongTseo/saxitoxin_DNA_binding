@@ -1,0 +1,64 @@
+# Capture mON : sxtA4 -- fully 2'-O-methyl probe against the DNA target.
+# Calibration only: compare with duplex_capture_mon_sxta4_*.cif from AlphaFold 3.
+# Every residue of chain A is a modified residue, which is the hardest case for
+# Boltz-2's residue-level tokenization of modifications -- that is the point of
+# running it.
+version: 1
+sequences:
+  - rna:
+      id: A
+      sequence: ACGCCGUCGCACACGUAGGUGAUGU
+      modifications:
+        - position: 1
+          ccd: A2M
+        - position: 2
+          ccd: OMC
+        - position: 3
+          ccd: OMG
+        - position: 4
+          ccd: OMC
+        - position: 5
+          ccd: OMC
+        - position: 6
+          ccd: OMG
+        - position: 7
+          ccd: OMU
+        - position: 8
+          ccd: OMC
+        - position: 9
+          ccd: OMG
+        - position: 10
+          ccd: OMC
+        - position: 11
+          ccd: A2M
+        - position: 12
+          ccd: OMC
+        - position: 13
+          ccd: A2M
+        - position: 14
+          ccd: OMC
+        - position: 15
+          ccd: OMG
+        - position: 16
+          ccd: OMU
+        - position: 17
+          ccd: A2M
+        - position: 18
+          ccd: OMG
+        - position: 19
+          ccd: OMG
+        - position: 20
+          ccd: OMU
+        - position: 21
+          ccd: OMG
+        - position: 22
+          ccd: A2M
+        - position: 23
+          ccd: OMU
+        - position: 24
+          ccd: OMG
+        - position: 25
+          ccd: OMU
+  - dna:
+      id: B
+      sequence: ACATCACCTACGTGTGCGACGGCGT
