@@ -1,0 +1,48 @@
+{
+    "confidence_score": 0.5298980474472046,
+    "ptm": 0.24036772549152374,
+    "iptm": 0.0,
+    "ligand_iptm": 0.0,
+    "protein_iptm": 0.0,
+    "complex_plddt": 0.6022806763648987,
+    "complex_iplddt": 0.6022806763648987,
+    "complex_pde": 2.721297264099121,
+    "complex_ipde": 0.0,
+    "chains_ptm": {
+        "0": 0.24036772549152374
+    },
+    "pair_chains_iptm": {
+        "0": {
+            "0": 0.24036772549152374
+        }
+    },
+    "chain_ids": {
+        "0": "A"
+    },
+    "complex_pae": 6.857503414154053,
+    "complex_ipae": null,
+    "chains_pae": {
+        "0": 6.857503414154053
+    },
+    "pair_chains_pae": {
+        "0": {
+            "0": 6.857503414154053
+        }
+    },
+    "complex_pae_unweighted": 9.156229972839355,
+    "complex_ipae_unweighted": null,
+    "chains_pae_unweighted": {
+        "0": 9.156229972839355
+    },
+    "pair_chains_pae_unweighted": {
+        "0": {
+            "0": 9.156229972839355
+        }
+    },
+    "chiral_centers_checked": 0,
+    "chiral_centers_inverted": 0,
+    "chiral_centers_flattened": 0,
+    "bonds_checked": 0,
+    "bonds_out_of_range": 0,
+    "structure_checks_passed": true
+}

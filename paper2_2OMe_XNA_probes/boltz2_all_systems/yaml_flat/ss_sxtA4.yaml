@@ -1,0 +1,6 @@
+# sxtA4 target, free. DNA 25-mer.
+version: 1
+sequences:
+  - dna:
+      id: A
+      sequence: ACATCACCTACGTGTGCGACGGCGT

@@ -1,0 +1,20 @@
+# Capture L5-ON : sxtA4. Probe DNA 1-20 + LNA 21-25.
+version: 1
+sequences:
+  - dna:
+      id: A
+      sequence: ACGCCGTCGCACACGTAGGTGATGT
+      modifications:
+        - position: 21
+          ccd: LCG
+        - position: 22
+          ccd: LCA
+        - position: 23
+          ccd: TLN
+        - position: 24
+          ccd: LCG
+        - position: 25
+          ccd: TLN
+  - dna:
+      id: B
+      sequence: ACATCACCTACGTGTGCGACGGCGT

@@ -1,0 +1,6 @@
+# ON2, free. DNA 12-mer; 5'-thiol-C6 in the assay, not modelled.
+version: 1
+sequences:
+  - dna:
+      id: A
+      sequence: TCCCGTGGAAAC

@@ -1,0 +1,9 @@
+# Capture ON : sxtA4 -- DNA : DNA. 25/25 Watson-Crick.
+version: 1
+sequences:
+  - dna:
+      id: A
+      sequence: ACGCCGTCGCACACGTAGGTGATGT
+  - dna:
+      id: B
+      sequence: ACATCACCTACGTGTGCGACGGCGT

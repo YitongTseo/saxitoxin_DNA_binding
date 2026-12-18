@@ -4,17 +4,22 @@ Structural modelling for the follow-up study: what changes when the DNA oligonuc
 sensor are replaced by fully 2′-O-methyl RNA ("XNA", "m" prefix). Everything here is separate
 from the published aptasensor work in the repository root.
 
-All structures are AlphaFold 3 (AlphaFold Server) predictions. 2′-O-methyl strands were
+The first four folders below are AlphaFold 3 (AlphaFold Server) predictions; the two `boltz2_*`
+folders are Boltz-2 predictions run locally, for the chimeric probes the server cannot express
+and for a like-for-like size comparison of every system. 2′-O-methyl strands were
 submitted as RNA with a 2′-O-methyl CCD component at every position (`A2M`, `OMC`, `OMG`,
 `OMU`), so T becomes U. The 5′-thiol-C6 surface linker is not modelled.
 
-## The three studies
+## The studies
 
 | Folder | System | Structures | Start with |
 |---|---|---|---|
 | [`XNA_AF3_Structures/`](XNA_AF3_Structures) | The 50-nt saxitoxin aptamer (TH-Apt) as DNA and as fully 2′-OMe RNA | 4 jobs × 5 models | [`REPORT.md`](XNA_AF3_Structures/REPORT.md) |
 | [`af3_duplex_jobs/`](af3_duplex_jobs) | The 12-bp ON1 : ON2 duplex in all four backbone combinations | 4 duplexes × 5 seeds × 5 models | [`REPORT.md`](af3_duplex_jobs/REPORT.md), [`REPORT_thermo_hydro.md`](af3_duplex_jobs/REPORT_thermo_hydro.md) |
 | [`af3_capture_probe_jobs/`](af3_capture_probe_jobs) | The 25-nt sxtA4 capture probe (DNA and 2′-OMe), the sxtA4 target, and their duplexes | 5 systems × 3 seeds × 5 models | [`REPORT.md`](af3_capture_probe_jobs/REPORT.md) |
+| [`af3_partial_mod_25mer_jobs/`](af3_partial_mod_25mer_jobs) | Capture probes with only the 3′-terminal five bases modified, as LNA or 2′-OMe, free and with sxtA4 | 4 systems, jobs written for local AF3, **not yet run** | [`README.md`](af3_partial_mod_25mer_jobs/README.md) |
+| [`boltz2_all_systems/`](boltz2_all_systems) | **Every system** — 12-mer and 25-mer, free strands and duplexes, including the L5 / m5 probes — with one model, measured and drawn to scale (size, standing height, relative positions, overlays) | 17 systems × 3 seeds × 5 models (Boltz-2) | [`REPORT.md`](boltz2_all_systems/REPORT.md) |
+| [`boltz2_partial_mod_25mer/`](boltz2_partial_mod_25mer) | Validation behind the above: Boltz-2 against AF3, chemistry checks on the LNA / 2′-OMe residues, and a Boltz-1 control for the L5 duplex | 6 systems | [`REPORT.md`](boltz2_partial_mod_25mer/REPORT.md) |
 
 ## Strands
 
@@ -26,13 +31,20 @@ submitted as RNA with a 2′-O-methyl CCD component at every position (`A2M`, `O
 | mON2 | `UCCCGUGGAAAC` (5′-thiol-C6 in the assay) | 2′-OMe | `af3_duplex_jobs` |
 | Capture ON | `ACGCCGTCGCACACGTAGGTGATGT` (5′-thiol-C6 in the assay) | DNA | `af3_capture_probe_jobs` |
 | Capture mON | `ACGCCGUCGCACACGUAGGUGAUGU` (5′-thiol-C6 in the assay) | 2′-OMe | `af3_capture_probe_jobs` |
-| sxtA4 | `ACATCACCTACGTGTGCGACGGCGT` | DNA | `af3_capture_probe_jobs` |
+| Capture L5-ON | `ACGCCGTCGCACACGTAGGTGATGT` (5′-thiol-C6 in the assay) | DNA 1–20 + LNA 21–25 | `af3_partial_mod_25mer_jobs` |
+| Capture m5-ON | `ACGCCGTCGCACACGTAGGTGATGT` (5′-thiol-C6 in the assay) | DNA 1–20 + 2′-OMe 21–25 | `af3_partial_mod_25mer_jobs` |
+| sxtA4 | `ACATCACCTACGTGTGCGACGGCGT` | DNA | `af3_capture_probe_jobs`, `af3_partial_mod_25mer_jobs` |
 | TH-Apt | `GGCGGGTTTTGAGGGTCGCATCCCGTGGAAACAGGTTCATTGTTCCCGCC` | DNA and 2′-OMe | `XNA_AF3_Structures` |
 
 ON2 is positions 21–32 of TH-Apt; ON1 is its complement. The four ON1 : ON2 duplexes are
 **ON1 : ON2** (DNA : DNA), **mON1 : ON2** (2′-OMe : DNA), **ON1 : mON2** (DNA : 2′-OMe) and
 **mON1 : mON2** (2′-OMe : 2′-OMe). Older file names use the keys `DNA-DNA`, `XNA-DNA`,
 `DNA-XNA`, `XNA-XNA` for the same four, ON1's chemistry first.
+
+Every strand in the table is also modelled in `boltz2_all_systems`, together with the four
+12-mer single strands, which the AlphaFold Server jobs in
+[`af3_duplex_jobs/`](af3_duplex_jobs) (`all_four_single_strands_5reps_seeds-1-2-3-4-5.json`)
+are ready to produce as well.
 
 ## Layout of each study folder
 
@@ -88,3 +100,13 @@ need them.
   nearest-neighbour thermodynamics on the sequence, and are estimates for the 2′-OMe strands.
 - AF3 probably over-idealises DNA : 2′-OMe hybrids towards full A-form.
 - T→U in the 2′-OMe strands also removes the thymine 5-methyl group.
+- The partially modified probes cannot be submitted to the AlphaFold Server at all: it allows no
+  LNA component, and its 2′-OMe components only inside an RNA chain. Those jobs are written for
+  the local open-source AlphaFold 3 — see
+  [`af3_partial_mod_25mer_jobs/README.md`](af3_partial_mod_25mer_jobs/README.md) — and were run in
+  Boltz-2 instead. Boltz-2 reproduces the AF3 duplexes (sizes agree to within 3 Å), but it
+  stretches the LNA bridge in the L5-ON : sxtA4 duplex (up to 3.2 Å against 1.42 Å); use the Boltz-1
+  models of that one system ([`boltz2_partial_mod_25mer/REPORT.md`](boltz2_partial_mod_25mer/REPORT.md)).
+- Free single strands get low confidence in every model (median Boltz-2 pLDDT 52–89 per system) and the two
+  predictors disagree on their size by up to 14 Å: read them as "compact, not extended", not as a
+  structure.

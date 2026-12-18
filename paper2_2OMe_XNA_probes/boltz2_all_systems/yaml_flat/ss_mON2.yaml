@@ -1,0 +1,31 @@
+# mON2, free. Fully 2'-O-methyl RNA 12-mer (T -> U).
+version: 1
+sequences:
+  - rna:
+      id: A
+      sequence: UCCCGUGGAAAC
+      modifications:
+        - position: 1
+          ccd: OMU
+        - position: 2
+          ccd: OMC
+        - position: 3
+          ccd: OMC
+        - position: 4
+          ccd: OMC
+        - position: 5
+          ccd: OMG
+        - position: 6
+          ccd: OMU
+        - position: 7
+          ccd: OMG
+        - position: 8
+          ccd: OMG
+        - position: 9
+          ccd: A2M
+        - position: 10
+          ccd: A2M
+        - position: 11
+          ccd: A2M
+        - position: 12
+          ccd: OMC

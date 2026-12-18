@@ -1,0 +1,17 @@
+# Capture L5-ON, free. DNA 1-20 + LNA 21-25 (+G+A+T+G+T).
+version: 1
+sequences:
+  - dna:
+      id: A
+      sequence: ACGCCGTCGCACACGTAGGTGATGT
+      modifications:
+        - position: 21
+          ccd: LCG
+        - position: 22
+          ccd: LCA
+        - position: 23
+          ccd: TLN
+        - position: 24
+          ccd: LCG
+        - position: 25
+          ccd: TLN

@@ -1,0 +1,6 @@
+# ON1, free. DNA 12-mer.
+version: 1
+sequences:
+  - dna:
+      id: A
+      sequence: GTTTCCACGGGA

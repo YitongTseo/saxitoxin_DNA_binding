@@ -8,3 +8,9 @@ __pycache__/
 paper2_2OMe_XNA_probes/XNA_AF3_Structures/unz_*/
 paper2_2OMe_XNA_probes/af3_duplex_jobs/unz/
 paper2_2OMe_XNA_probes/af3_capture_probe_jobs/unz/
+
+# Raw Boltz-2 output (re-creatable with boltz2_all_systems/run_all.sh); structures/ holds the renamed copies
+paper2_2OMe_XNA_probes/boltz2_all_systems/boltz_raw/
+paper2_2OMe_XNA_probes/boltz2_all_systems/runs/
+paper2_2OMe_XNA_probes/boltz2_partial_mod_25mer/boltz_out/
+paper2_2OMe_XNA_probes/boltz2_partial_mod_25mer/boltz1_out/

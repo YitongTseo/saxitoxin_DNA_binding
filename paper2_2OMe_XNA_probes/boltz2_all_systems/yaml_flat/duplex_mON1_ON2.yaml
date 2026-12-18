@@ -1,0 +1,34 @@
+# mON1 : ON2 -- 2'-OMe : DNA.
+version: 1
+sequences:
+  - rna:
+      id: A
+      sequence: GUUUCCACGGGA
+      modifications:
+        - position: 1
+          ccd: OMG
+        - position: 2
+          ccd: OMU
+        - position: 3
+          ccd: OMU
+        - position: 4
+          ccd: OMU
+        - position: 5
+          ccd: OMC
+        - position: 6
+          ccd: OMC
+        - position: 7
+          ccd: A2M
+        - position: 8
+          ccd: OMC
+        - position: 9
+          ccd: OMG
+        - position: 10
+          ccd: OMG
+        - position: 11
+          ccd: OMG
+        - position: 12
+          ccd: A2M
+  - dna:
+      id: B
+      sequence: TCCCGTGGAAAC

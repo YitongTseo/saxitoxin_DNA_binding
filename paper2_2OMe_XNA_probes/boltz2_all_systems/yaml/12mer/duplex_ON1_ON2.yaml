@@ -1,0 +1,9 @@
+# ON1 : ON2 -- DNA : DNA. 12/12 Watson-Crick.
+version: 1
+sequences:
+  - dna:
+      id: A
+      sequence: GTTTCCACGGGA
+  - dna:
+      id: B
+      sequence: TCCCGTGGAAAC
